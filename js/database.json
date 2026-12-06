@@ -5794,9 +5794,17 @@
       ],
       "dublagem": "não dublado",
       "filmes": 0,
-      "generos": [],
-      "sinopse": "Imagine a seguinte situação: você tranquilo em casa, até que subtamente uma garota de cosplay aparce na sua porta alegando ser um culpido que possui um caderno mágico chamado Kiss note, e que devido a um pequeno deslize, a vida DELA, e pasme, sua VIDA SEXUAL correm perigo caso VOCê não arrume uma namorada em 24 horas. É essa a enrascada na qual Seiji Aino acaba se metendo, e se você não achar a situação complicada o suficiente, imagina seuu primeiro alvo é uma maluca psicopata, e que as coisas não param por ai.",
-      "recomendacao": null,
+      "generos": [
+        "harém",
+        "comédia romântica",
+        "comédia",
+        "ecchi",
+        "escolar",
+        "romance",
+        "sobrenatural"
+      ],
+      "sinopse": "Imagine a seguinte situação: você tranquilo em casa, até que subtamente uma garota de cosplay aparece na sua porta alegando ser um culpido que possui um caderno mágico chamado Kiss note, e que devido a um pequeno deslize, a vida DELA, e pasme, sua VIDA SEXUAL correm perigo caso VOCê não arrume uma namorada em 24 horas. É essa a enrascada na qual Seiji Aino acaba se metendo, e se você não achar a situação complicada o suficiente, imagina seuu primeiro alvo é uma maluca psicopata, e que as coisas não param por ai.",
+      "recomendacao": "Baixa prioridade",
       "onde_ver": [
         "Crunchyroll"
       ],
@@ -5805,32 +5813,42 @@
       "estudio": [
         "Zexcs"
       ],
-      "classificacao_indicativa": null,
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
-      "manual_status": null
+      "manual_status": "Incompleto"
     },
     {
       "id": 163,
       "titulo_referencia": "Love, Chunibyo & Other Delusions",
       "id_anilist": [
-        14741
+        14741,
+        16934,
+        18671,
+        98762
       ],
       "dublagem": "não dublado",
-      "filmes": 0,
-      "generos": [],
-      "sinopse": null,
-      "recomendacao": null,
+      "filmes": 2,
+      "generos": [
+        "comédia romântica",
+        "comédia",
+        "romance",
+         "escolar",
+         "fofo",
+         "slice of life"
+      ],
+      "sinopse": "Todos tivemos aquela fase na escola na qual não nos orgulhamos, para alguns pode ter sido pintar as unhsa de preto, para outros pode ter sido correr com os braços para trás. Porém existem casos graves de desassociação de indentidade, onde as pessoas continuavam a acreditar nas próprias fantasias mesmo no ensino médio, assim sendo apelidadas de Chuunibyou. Com isso em mente, nós conhecemos Yuuta Togashi, um ex Chuunibyou que busca apagar seu passado a todo custo para poder aproveitar uma vida normal de ensino médio, porém, seu passado parece voltar para atormenta-lo em forma de uma garota fofa com Chuunibyou e que insiste em recruta-lo para seu exercito de magos lendários (brincar com ela). Sendo assim agora nosso reabilitado rapaz terá que aturar as esquizitices de sua companheira de alto nível (de problemas mentais)",
+      "recomendacao": "Alta prioridade",
       "onde_ver": [
-        "Crunchyroll"
+
       ],
       "ordem": null,
       "data_lancamento": "04/10/2012",
       "estudio": [
         "Kyoto Animation"
       ],
-      "classificacao_indicativa": null,
+      "classificacao_indicativa": 12,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
