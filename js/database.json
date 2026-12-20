@@ -5862,34 +5862,60 @@
       ],
       "dublagem": "não dublado",
       "filmes": 0,
-      "generos": [],
-      "sinopse": null,
-      "recomendacao": null,
+      "generos": [
+        "escolar",
+        "romance",
+        "comédia romântica",
+        "comédia",
+        "harém",
+        "drama"
+      ],
+      "sinopse": "Época de eleição para o conselho estudantil e a candidata favorita propõe diversas mudanças, incluindo a abolição de clubes inúteis. Por algum motivo descoonhecido, os membros do clube de Degustação Culinária se sentem ameaçados, e se veem obrigados a concorrer à presidência. O que eles não esperavam é a bagunça que iria se desenrolar, um cheia de amor, eleição e chocolate (cinema).",
+      "recomendacao": "Baixa prioridade",
       "onde_ver": [
-        "Crunchyroll"
+        ""
       ],
       "ordem": null,
       "data_lancamento": "06/07/2012",
       "estudio": [
         "AIC Build"
       ],
-      "classificacao_indicativa": null,
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
-      "manual_status": null
+      "manual_status": "Finalizado"
     },
     {
       "id": 165,
       "titulo_referencia": "Made in Abyss",
       "id_anilist": [
-        97986
+        97986,
+        101343,
+        101344,
+        100643,
+        114745
       ],
       "dublagem": "dublado",
       "filmes": 2,
-      "generos": [],
-      "sinopse": null,
-      "recomendacao": null,
+      "generos": [
+        "aventura",
+        "ação",
+        "distopia",
+        "drama",
+        "fantasia",
+        "fem-protag",
+         "fofo",
+          "good vibes",
+          "mistério",
+          "sci-fi",
+          "sobrenatural",
+          "tensão",
+          "violência"
+
+      ],
+      "sinopse": "O Abismo, uma cratera colossal e misteriósa que perfura a Terra a profundidades até então desconhecidas pela humanidade. Lar de criaturas, flora, civilizações e tecnologias misteriosas, ela naturalmente atrai diversos exploradores curiosos, esses apelidados de Mergulhadores e ranqueados por cores de apitos com base em sua experiencia. E assim nós temos Riko, uma jovem aventureira que decide finalmente partir para o abismo em busca de sua mãe desaparecida junto seu novo amigo ciborgue com amnesia. O que pode dar de errado? ",
+      "recomendacao": "Alta prioridade",
       "onde_ver": [
         "Crunchyroll"
       ],
@@ -5898,7 +5924,7 @@
       "estudio": [
         "Kinema Citrus"
       ],
-      "classificacao_indicativa": null,
+      "classificacao_indicativa": 18,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
