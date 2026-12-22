@@ -5931,30 +5931,36 @@
       "manual_status": null
     },
     {
-      "id": 166,
-      "titulo_referencia": "Magical Sempai",
-      "id_anilist": [
-        105074
-      ],
-      "dublagem": "não dublado",
-      "filmes": 0,
-      "generos": [],
-      "sinopse": null,
-      "recomendacao": null,
-      "onde_ver": [
-        "Crunchyroll"
-      ],
-      "ordem": null,
-      "data_lancamento": "10/07/2019",
-      "estudio": [
-        "Shin-Ei Animation"
-      ],
-      "classificacao_indicativa": null,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": null
-    },
+    "titulo_referencia": "Magical Senpai",
+    "id_anilist": [
+      105074
+    ],
+    "dublagem": "não dublado",
+    "filmes": 0,
+    "generos": [
+      "comédia romântica",
+      "comédia",
+      "ecchi",
+      "educativo",
+      "romance",
+      "slice of life"
+    ],
+    "sinopse": "Você é um calouro do primeiro ano do ensino médio e precisa de matricular em algum dos clubes escolares contra sua vontade, e assim, você decide ir em busca de um clube que exija o minimo de esforço. Na busca, você acaba achando algo estranho: um clube de magica, onde a lider é uma veterana esquisita que acha que sabe fazer magica, mas que no fim sempre acaba falhando de formas constrangedoras (e surpreendentemente safadas). Mas sei lá né, parece divertio.",
+    "recomendacao": "Baixa prioridade",
+    "onde_ver": [
+      "Crunchyroll"
+    ],
+    "ordem": null,
+    "data_lancamento": "10/07/2019",
+    "estudio": [
+      "LIDENFILMS"
+    ],
+    "classificacao_indicativa": 14,
+    "manual_titulo": null,
+    "manual_capa": null,
+    "manual_episodios": null,
+    "manual_status": null
+  },
     {
       "id": 167,
       "titulo_referencia": "Makeine: Too Many Losing Heroines!",
