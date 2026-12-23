@@ -6003,18 +6003,26 @@
       ],
       "dublagem": "não dublado",
       "filmes": 0,
-      "generos": [],
-      "sinopse": null,
-      "recomendacao": null,
+      "generos": [
+        "romeu e julieta",
+        "administração",
+        "aventura",
+        "ação",
+        "drama",
+        "fantasia",
+        "romance"
+      ],
+      "sinopse": "Após finalmente fazer seu caminho até o boss final, nosso herói acabva descobrindo que 'o' Rei demonio, na vedade é uma linda dama que busca a ajuda dele para manter a prosperidade entre as raças. Ela mesma nunca quis eliminar a reaça humana, e mesmo eles teriam muito a perder com o fim da guerra. Sendo assim, o guerreiro decide cooperar com o diabo devido seus argumentos e sua natureza surpreendetemente gentil (mas tb né, com 2 argumento daquele taman-). Mas parece que essa simples cooperação começa a evoluir para algo a mais.",
+      "recomendacao": "Média prioridade",
       "onde_ver": [
         "Crunchyroll"
       ],
       "ordem": null,
       "data_lancamento": "05/01/2013",
       "estudio": [
-        "Diomedéa"
+        "Arms"
       ],
-      "classificacao_indicativa": null,
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
