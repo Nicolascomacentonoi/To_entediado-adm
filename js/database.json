@@ -6036,18 +6036,29 @@
       ],
       "dublagem": "não dublado",
       "filmes": 0,
-      "generos": [],
-      "sinopse": null,
-      "recomendacao": null,
+      "generos": [
+        "comédia romântica",
+        "aventura",
+        "ação",
+        "comédia",
+        "criminal",
+        "ecchi",
+        "harém",
+        "paranormal",
+        "romance",
+        "super poderes"
+      ],
+      "sinopse": "Nas sombras de uma sociedade movida pelo sangue derramado em conflitos, assassinos perpetuam seus legados em familias que passam suas tecnicas originais de geração em geração. E entre as mais prestigiadas está o Clã Gero, reverenciados por suas tecnicas extremamente refinadas de envenenamento, mas que atualmente passam por um problema inusitado: Seu herdeiro não pretende possuir descendentes (ou pelo menos não até ele achar uma mulher que ame). Mas a situação muda quando decidem casar sua irmã (lésbica) com um homem para perpetuar o clã em seu lugar caso ele continue de gracinha. Sem escolha, Hikaru Gero junto de seu novo amig'o' experiente vão em busca de uma pretendente digna e principalmente... tornar ele digno dela     ",
+      "recomendacao": "Média prioridade",
       "onde_ver": [
         "Crunchyroll"
       ],
       "ordem": null,
-      "data_lancamento": "05/07/2025",
+      "data_lancamento": "07/04/2026",
       "estudio": [
-        "Lay-duce"
+        "Bones Film"
       ],
-      "classificacao_indicativa": null,
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -6061,9 +6072,16 @@
       ],
       "dublagem": "não dublado",
       "filmes": 0,
-      "generos": [],
-      "sinopse": null,
-      "recomendacao": null,
+      "generos": [
+        "comédia romântica",
+        "comédia",
+        "ecchi",
+        "escolar",
+        "harém",
+        "romance"
+      ],
+      "sinopse": "Dizem que o pior que ela pode dizer é 'Não', mas nosso pobre garoto Masamune Makabe descobriu em primeira mão o quão cruel é essa mentira. Após ser apelidado de Poquinho e rejeitado de maneira brutal, Masamune decide dedicar sua vida a se vingar da patricinha, passa por aquelas transformações de pós-termino e fica bonitão a tempo da suas estreia no ensino médio. E por pura COINCIDÊNCIA, na escola, ele acaba se reencontrando com a tal patricinha: Aki Adagaki, que obviamente não reconhece o rapaz completramente mudado. Com os astros alinhados, ele finalmente tem a oportunidade perfeita para concretizar seu plano, ou era isso que ele pensava. Uma misteriosa carta é encontrada em seu armário, cujo o remetente anonimo insinua conhecer seu passado sombrio e parece ser uma ameaça para seu plano incrível. ",
+      "recomendacao": "Baixa prioridade",
       "onde_ver": [
         "Crunchyroll"
       ],
@@ -6072,7 +6090,7 @@
       "estudio": [
         "Silver Link"
       ],
-      "classificacao_indicativa": null,
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
