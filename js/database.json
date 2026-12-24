@@ -5264,865 +5264,867 @@
       "manual_episodios": null,
       "manual_status": "Incompleto"
     },
-    {
-      "id": 147,
-      "titulo_referencia": "Kaguya-sama: Love is War",
-      "id_anilist": [
-        101921,
-        112641,
-        125367,
-        151384,
-        194884,
-        205081
-      ],
-      "dublagem": "dublado",
-      "filmes": 3,
-      "generos": [
-        "romance",
-        "comédia romântica",
-        "comédia",
-        "escolar",
-        "fofo",
-        "slice of life",
-        "drama"
-      ],
-      "sinopse": "Miyuki, vindo de origem humilde, conquistou o cargo de presidente do conselho estudantil da escola mais prestigiada do Japão após uma longa e dura trajetória, enquanto a vice-presidente Kaguya é herdeira de uma das maiores empresas do Japão. Esses dois são um exemplo de perfeição e o orgulho da escola, além de serem adorados pelos alunos por suas personalidades descoladas e maduras. Porém o que as pessoas não imaginam é que apesar de suas origens, ambos acabam cultivando um interesse crescente um pelo outro, que infelizmente, não conseguem expressar de maneira honesta por puro orgulho e falta de experiência. Sendo assim, ambos não veem outra alternativa senão fazer o outro se confessar primeiro, afinal, o amor é uma guerra, e quem se confessar perde.",
-      "recomendacao": "Alta prioridade",
-      "onde_ver": [
-        "Crunchyroll"
-      ],
-      "ordem": {
-        "conselho": "",
-        "sequencia": [
-          101921,
-          112641,
-          125367,
-          151384,
-          194884,
-          205081
-        ]
-      },
-      "data_lancamento": "12/01/2019",
-      "estudio": [
-        "A-1 Pictures"
-      ],
-      "classificacao_indicativa": 14,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": 37,
-      "manual_status": "Incompleto"
-    },
-    {
-      "id": 148,
-      "titulo_referencia": "Kaiju No. 8",
-      "id_anilist": [
-        153288,
-        178754,
-        204362
-      ],
-      "dublagem": "dublado",
-      "filmes": 1,
-      "generos": [
-        "neo shounen",
-        "shounen",
-        "ação",
-        "comédia",
-        "drama",
-        "fantasia moderna",
-        "romance",
-        "sci-fi",
-        "super poderes",
-        "paranormal",
-        "distopia"
-      ],
-      "sinopse": "Em uma sociedade assolada por ataques constantes de Kaijus, existem diversos grupos governamentais responsáveis por conter essas ameaças, e entre eles, está a esquecida e pobre equipe de limpeza responsável por esquartejar e se livrar dos cadáveres colossais. Kafka Hibino tem 32 anos e é um desses faxineiros que até hoje sonha em se tornar um soldado de elite para lutar contra esses monstros junto de sua amiga de infância Mina Ashino, que atualmente, é um dos maiores soldados do exército. Porém, quando Kafka estava prestes a prestar sua última tentativa de se alistar, ele acaba sendo possuído por um poder misterioso que lhe concede a capacidade de se tornar um kaiju humanoide de mais alto escalão em poder de luta. Agora junto de seu novo amigo, Kafka se junta ao exército para lutar contra Kaijus enquanto esconde seu poder pra não virar o trabalho de sua antiga equipe (entendeu? porque eles limpam Kaijus mortos).",
-      "recomendacao": "Alta prioridade",
-      "onde_ver": [
-        "Crunchyroll"
-      ],
-      "ordem": null,
-      "data_lancamento": "13/04/2024",
-      "estudio": [
-        "Production I.G"
-      ],
-      "classificacao_indicativa": 14,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": "Incompleto"
-    },
-    {
-      "id": 149,
-      "titulo_referencia": "Kakegurui",
-      "id_anilist": [
-        98314,
-        100876
-      ],
-      "dublagem": "dublado",
-      "filmes": 0,
-      "generos": [
-        "jogos mentais",
-        "ecchi",
-        "escolar",
-        "esporte",
-        "mistério"
-      ],
-      "sinopse": "Similar a uma escola pública brasileira, a escola Hakkaou Private Academy prepara seus alunos para o mundo real, operando normalmente durante o dia, mas se transformando em um fodendo cassino de noite. A escola propõe que os estudantes, por serem todos de famílias ricas, devem desenvolver lábia e sagacidade apostando dinheiro com seus colegas, para assim, se tornarem herdeiros capazes de tocar os negócios da família. E para manter a ordem, existem 3 regras: independente da aposta, ela deve ser cumprida; você perde instantaneamente se for pego trapaceando; e se você acumular muitas dívidas... você perde sua alforria. Assustador, né? A não ser que você tenha fetiche em adrenalina de aposta... é bem estranho mesmo.",
-      "recomendacao": "Baixa prioridade",
-      "onde_ver": [
-        "Netflix"
-      ],
-      "ordem": null,
-      "data_lancamento": "01/07/2017",
-      "estudio": [
-        "MAPPA"
-      ],
-      "classificacao_indicativa": 16,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": "Incompleto"
-    },
-    {
-      "id": 150,
-      "titulo_referencia": "Kaze no Stigma",
-      "id_anilist": [
-        1691
-      ],
-      "dublagem": "dublado",
-      "filmes": 0,
-      "generos": [
-        "ação",
-        "sobrenatural",
-        "romance",
-        "mistério",
-        "drama"
-      ],
-      "sinopse": "Por ter herdado poderes de vento em vez de fogo, Kazuma acaba sendo expulso do famigerado clã Kannagi em desgraça depois de ser solado por sua prima mais nova. Porém, anos se passam e é registrado um estranho número de membros do clã Kannagi sendo mortos por magia de vento, que rapidamente passam a suspeitar que Kazuma possa estar se vingando do clã. Agora, depois de muito tempo, Kazuma é obrigado a voltar para casa e trabalhar com a herdeira (sua prima) para achar o verdadeiro culpado. Mas é claro que ele não fará isso sem farmar aura e... seduzir a prima?",
-      "recomendacao": "Baixa prioridade",
-      "onde_ver": [
-        "Crunchyroll"
-      ],
-      "ordem": null,
-      "data_lancamento": "11/04/2007",
-      "estudio": [
-        "Gonzo"
-      ],
-      "classificacao_indicativa": 14,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": "Incompleto"
-    },
-    {
-      "id": 151,
-      "titulo_referencia": "Kemono Jihen",
-      "id_anilist": [
-        114085
-      ],
-      "dublagem": "não dublado",
-      "filmes": 0,
-      "generos": [
-        "sobrenatural",
-        "criminal",
-        "shounen",
-        "ação",
-        "super poderes",
-        "violência"
-      ],
-      "sinopse": "Kohachi Inugami é um detetive especializado em casos sobrenaturais, e se encontra a caminho de um vilarejo distante para investigar um caso de uma possível aparição de um chupa cu- cabra. Durante sua estadia, Kohachi se encontra com um jovem curioso e decide recrutá-lo como ajudante temporário, o rapaz se chama Dorotabu e apresenta claros sinais de abuso e exclusão. Ao longo da investigação, Dorotabu descobre sua própria natureza e percebe que ele mesmo é o monstro responsável pelo caso, porém logo é corrigido pelo detetive que explica para o jovem que existem muitas outras pessoas com origens sobrenaturais como ele, incluindo o próprio Kohachi que se revela ser um derivado de Tanuki. Após desvendarem o caso, Kohachi oferece para Dorotabu um cargo de assistente em sua agência, para que assim ele possa achar um novo propósito enquanto descobre mais sobre sua origem.",
-      "recomendacao": "Média prioridade",
-      "onde_ver": [
-        "Crunchyroll"
-      ],
-      "ordem": null,
-      "data_lancamento": "10/01/2021",
-      "estudio": [
-        "Ajia-Do"
-      ],
-      "classificacao_indicativa": 14,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": "Incompleto"
-    },
-    {
-      "id": 152,
-      "titulo_referencia": "Kemono Michi: Rise Up",
-      "id_anilist": [
-        107339
-      ],
-      "dublagem": "não dublado",
-      "filmes": 0,
-      "generos": [
-        "isekai",
-        "slice of life",
-        "ação",
-        "fantasia",
-        "furry",
-        "comédia",
-        "brainrot",
-        "ecchi"
-      ],
-      "sinopse": "A fim de proteger seu reino de uma terrível ameaça, a princesa acaba realizando um ritual para invocar o mais forte guerreiro de um mundo paralelo, o que ela não esperava era invocar Genzou Shibata, o fodendo campeão de peso pesado mundial em luta livre, que para o azar da pobre princesa, parecia estar pouco se fodendo para esse papinho de herói. A verdade é que Genzou sempre sonhou em abrir uma pet shop e passar sua vida rodeado de animais fofos, mas foi forçado a ganhar dinheiro usando seu incrível talento como lutador. Porém agora ele finalmente está no lugar certo, um mundo onde ele pode ser amigo de demi-humanos e... acariciá-los? Pera, isso tá ficando estranho.",
-      "recomendacao": "Baixa prioridade",
-      "onde_ver": [
-        "Crunchyroll"
-      ],
-      "ordem": null,
-      "data_lancamento": "02/10/2019",
-      "estudio": [
-        "ENGI"
-      ],
-      "classificacao_indicativa": 14,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": "Incompleto"
-    },
-    {
-      "id": 153,
-      "titulo_referencia": "KENGAN ASHURA Part I",
-      "id_anilist": [
-        100891,
-        111048,
-        146638,
-        169692
-      ],
-      "dublagem": "dublado",
-      "filmes": 0,
-      "generos": [
-        "porrada",
-        "ação",
-        "cgi",
-        "comédia",
-        "drama",
-        "mistério",
-        "esporte",
-        "violência"
-      ],
-      "sinopse": "No mundo das grandes empresas, acordos e negócios são fechados através de reuniões formais e muita persuasão, ou pelo menos é isso que as pessoas normais pensam. Nesse mundo, os acordos são fechados através de duelos travados por gladiadores recrutados por ambos os lados, acontece que essa cultura foi criada há muitas gerações atrás como um método para resolver conflitos e acordos entre os nobres. E quem acaba descobrindo isso é Kazuo Yamashita, um pobre pai solteiro de meia-idade que é inesperadamente envolvido nesses esquemas e acaba recebendo um gladiador de estimação para participar desses duelos no lugar de seu chefe. O que Yamashita não esperava seria a dificuldade em lidar com Ouma Tokita, um gladiador desconhecido mas que possui uma força digna do título de 'Ashura'. Agora os dois são obrigados a trabalhar em equipe para cumprir com as misteriosas expectativas do chefe enquanto se fortalecem ao longo das batalhas.",
-      "recomendacao": "Veja o mangá",
-      "onde_ver": [
-        "Netflix"
-      ],
-      "ordem": null,
-      "data_lancamento": "31/07/2019",
-      "estudio": [
-        "Larx Entertainment"
-      ],
-      "classificacao_indicativa": null,
-      "manual_titulo": "Kengan Ashura",
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": "Finalizado"
-    },
-    {
-      "id": 154,
-      "titulo_referencia": "Kiznaiver",
-      "id_anilist": [
-        21421
-      ],
-      "dublagem": "não dublado",
-      "filmes": 0,
-      "generos": [
-        "mistério",
-        "drama",
-        "romance",
-        "comédia",
-        "escolar",
-        "paranormal",
-        "sci-fi"
-      ],
-      "sinopse": "'Para alcançar a paz, os humanos devem compartilhar sua dor' esse é o objetivo do Kizuna Project, que busca desenvolver uma tecnologia capaz de conectar as pessoas para acabar com os conflitos. E para completar essa pesquisa, um experimento é iniciado onde 7 indivíduos juvenis e excêntricos são raptad- convidados para compartilharem seus fardos como Kiznaivers (e todos choram no cinema). Entre eles se destaca Katsuhira Agata, um jovem de passado nebuloso que perdeu sua capacidade de sentir dor, o que acabou moldando sua personalidade complacente e indiferente. Agora forçado a participar deste experimento, Katsuhira decide aproveitar essa oportunidade para entender melhor as pessoas enquanto tenta recuperar seus sentimentos no processo.",
-      "recomendacao": "Média prioridade",
-      "onde_ver": [
-        "Crunchyroll"
-      ],
-      "ordem": null,
-      "data_lancamento": "09/04/2016",
-      "estudio": [
-        "Trigger"
-      ],
-      "classificacao_indicativa": 14,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": "Finalizado"
-    },
-    {
-      "id": 155,
-      "titulo_referencia": "Komi Can’t Communicate",
-      "id_anilist": [
-        133965,
-        142984
-      ],
-      "dublagem": "dublado",
-      "filmes": 0,
-      "generos": [
-        "comédia romântica",
-        "comédia",
-        "romance",
-        "slice of life",
-        "escolar",
-        "fofo"
-      ],
-      "sinopse": "HitoHito Tadano é um cara mediano e comum, cujo único objetivo é desfrutar sua nova vida no ensino médio, ou pelo menos era esse o plano até o destino cruzar seu caminho com Shouko Komi, a super idol e estrela da escola devido à sua aparência fenomenal e personalidade fria e reservada. Porém, graças à sua alta perspicácia e capacidade de ler o clima, Tadano percebe que toda essa frieza é na verdade ansiedade social, e assim descobre que Komi é na verdade uma garota amável e amigável mas que sofre de um transtorno sério que a impede de se comunicar com as pessoas ao seu redor. Assim sendo, Tadano se comove e decide usar suas capacidades comunicativas para ajudar Komi a realizar seu sonho de fazer 100 amigos, que acaba de descer para 99. O que ambos não contavam é que essa escola é basicamente um hospício.",
-      "recomendacao": "Alta prioridade",
-      "onde_ver": [
-        "Netflix"
-      ],
-      "ordem": null,
-      "data_lancamento": "07/10/2021",
-      "estudio": [
-        "OLM"
-      ],
-      "classificacao_indicativa": 14,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": "Incompleto"
-    },
-    {
-      "id": 156,
-      "titulo_referencia": "KONOSUBA -God's blessing on this wonderful world!",
-      "id_anilist": [
-        21202,
-        21699,
-        102976,
-        136804,
-        187924
-      ],
-      "dublagem": "dublado",
-      "filmes": 3,
-      "generos": [],
-      "sinopse": "Após sofrer uma morte patética, Kazuma Satou se encontra no limbo diante de uma bela deusa que lhe oferece a opção de reencarnar normalmente (chato), ou ser transferido para um mundo de fantasia com algum objeto de sua escolha para lutar contra o mal etc. (super legal). Após escolher sabiamente, Kazuma comprova que um raio não cai duas vezes no mesmo lugar, e decide escolher a própria deusa Aqua como seu 'objeto de apoio'. Porém para seu infortúnio, Aqua fora de seu posto não passa de um peso morto, e agora, ambos terão que trabalhar juntos para formar uma equipe esquisita e embarcarem em uma jornada para... não morrerem de fome.",
-      "recomendacao": "Média prioridade",
-      "onde_ver": [
-        "Crunchyroll"
-      ],
-      "ordem": null,
-      "data_lancamento": "14/01/2016",
-      "estudio": [
-        "Studio Deen"
-      ],
-      "classificacao_indicativa": 14,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": 31,
-      "manual_status": "Incompleto"
-    },
-    {
-      "id": 157,
-      "titulo_referencia": "Kubo Won't Let Me Be Invisible",
-      "id_anilist": [
-        148969
-      ],
-      "dublagem": "não dublado",
-      "filmes": 0,
-      "generos": [
-        "fofo",
-        "comédia romântica",
-        "romance",
-        "comédia",
-        "slice of life",
-        "escolar"
-      ],
-      "sinopse": "Facilmente confundido com um elemento de cenário, Junta Shiraishi é um estudante que apenas busca desfrutar sua estreia no ensino médio, mas possui uma estranha circunstância que o torna praticamente invisível para os outros ao seu redor. Porém existe uma pessoa que faz questão de notar sua presença: Nagisa Kubo, sua colega de classe que se recusa a deixar o pobre garoto apodrecer na solidão.",
-      "recomendacao": "Média prioridade",
-      "onde_ver": [
-        "Crunchyroll"
-      ],
-      "ordem": null,
-      "data_lancamento": "11/01/2023",
-      "estudio": [
-        "Pine Jam"
-      ],
-      "classificacao_indicativa": "Livre",
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": "Incompleto"
-    },
-    {
-      "id": 158,
-      "titulo_referencia": "LAZARUS",
-      "id_anilist": [
-        167336
-      ],
-      "dublagem": "dublado",
-      "filmes": 0,
-      "generos": [
-        "ação",
-        "mistério",
-        "criminal",
-        "delinquente",
-        "distopia",
-        "sci-fi"
-      ],
-      "sinopse": "O ano é 2052 e uma súbita notícia choca o mundo: Deniz Skinner revela que seu remédio Hapna, que supostamente era apenas um analgésico perfeito, era na verdade um veneno extremamente elaborado, e que todos que tomaram a droga iriam começar a morrer em 1 mês caso não consigam pegar a cura que está com ele, em outras palavras, ele propõe um pega-pega valendo a vida de milhares de pessoas. Em resposta a isso, o governo decide formar um esquadrão descartável responsável por localizar e perseguir Deniz, um esquadrão composto por criminosos e pessoas envolvidas com o crime (basicamente o Esquadrão Suicida). E entre eles se destaca um BRASILEIRO muito pilantra que tem fetiche em escapar de prisões.",
-      "recomendacao": "Alta prioridade",
-      "onde_ver": [
-        "HBO Max"
-      ],
-      "ordem": null,
-      "data_lancamento": "06/04/2025",
-      "estudio": [
-        "MAPPA"
-      ],
-      "classificacao_indicativa": 16,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": "Finalizado"
-    },
-    {
-      "id": 159,
-      "titulo_referencia": "Link Click",
-      "id_anilist": [
-        126403,
-        136484,
-        170166,
-        191832
-      ],
-      "dublagem": "dublado",
-      "filmes": 0,
-      "generos": [
-        "viagem no tempo",
-        "sobrenatural",
-        "criminal",
-        "ação",
-        "drama",
-        "mistério",
-        "super poderes"
-      ],
-      "sinopse": "Indo contra todas as forças do universo, vamos falar do primeiro e único anime chinês bom: Dizem que uma foto vale mais que mil palavras, e logo, elas podem conter inúmeros segredos escondidos. Para isso, existe um boato de uma loja de fotografias administrada por uma bruxa que pode descobrir esses segredos perdidos. Mas a verdade é que a loja conta com Cheng Xiaoshi e Lu Guang, dois amigos com poderes misteriosos que permitem ver o momento em que a foto foi tirada a partir dos olhos do fotógrafo, com Xiaoshi na operação e Lu Guang guiando seu amigo para que ele não cometa erros. Porém viajar ao passado possui riscos graves, e uma pequena alteração pode fud- acabar com a nossa linha do tempo, por isso 2 regras: Você só tem 12 horas e NADA DE MUDAR O PASSADO... mesmo que ele possa ser doloroso.",
-      "recomendacao": "Alta prioridade",
-      "onde_ver": [
-        "Crunchyroll"
-      ],
-      "ordem": null,
-      "data_lancamento": "30/04/2021",
-      "estudio": [
-        "LAN Studio"
-      ],
-      "classificacao_indicativa": 14,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": "Incompleto"
-    },
-    {
-      "id": 160,
-      "titulo_referencia": "Lookism",
-      "id_anilist": [
-        158539
-      ],
-      "dublagem": "dublado",
-      "filmes": 0,
-      "generos": [
-        "sobrenatural",
-        "ação",
-        "comédia",
-        "delinquente",
-        "drama",
-        "escolar",
-        "harém",
-        "porrada",
-        "romance"
-      ],
-      "sinopse": "Já desejou acordar em um corpo diferente? Um corpo atraente, forte e atlético... Uma fantasia bem depreciativa, mas que acaba se tornando a realidade de Park Hyung Suk. Nosso menino Park, que não passava de mais uma vítima de bullying, misteriosamente acorda em um corpo completamente diferente logo antes de começar sua vida em uma nova escola, e como ele não é trouxa, ele decide aproveitar ao máximo sua nova vida feliz e popular. Mas como o mundo não é um morango, ainda parece existir uma condição: toda vez que ele dorme, ele acorda em outro corpo, alternando entre seu corpo original e o bonitão no lugar onde ele deixou eles. E como se não bastasse, parece existir mais uma condição: atrair confusão.",
-      "recomendacao": "Baixa prioridade",
-      "onde_ver": [
-        "Netflix"
-      ],
-      "ordem": null,
-      "data_lancamento": "08/12/2022",
-      "estudio": [
-        "Studio Mir"
-      ],
-      "classificacao_indicativa": 14,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": "Incompleto"
-    },
-    {
-      "id": 161,
-      "titulo_referencia": "Love After World Domination",
-      "id_anilist": [
-        132010
-      ],
-      "dublagem": "não dublado",
-      "filmes": 0,
-      "generos": [
-        "romeu e julieta",
-        "ação",
-        "comédia",
-        "comédia romântica",
-        "criminal",
-        "ecchi",
-        "fantasia moderna",
-        "fofo",
-        "romance"
-      ],
-      "sinopse": "O que aconteceria se o Ranger vermelho se apaixonasse por uma comandante do exército do mal? Bom, tá aí a resposta.",
-      "recomendacao": "Média prioridade",
-      "onde_ver": [
-        "Crunchyroll"
-      ],
-      "ordem": null,
-      "data_lancamento": "08/04/2022",
-      "estudio": [
-        "Project No.9"
-      ],
-      "classificacao_indicativa": 14,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": "Incompleto"
-    },
-    {
-      "id": 162,
-      "titulo_referencia": "Love Tyrant",
-      "id_anilist": [
-        21517
-      ],
-      "dublagem": "não dublado",
-      "filmes": 0,
-      "generos": [
-        "harém",
-        "comédia romântica",
-        "comédia",
-        "ecchi",
-        "escolar",
-        "romance",
-        "sobrenatural"
-      ],
-      "sinopse": "Imagine a seguinte situação: você tranquilo em casa, até que subitamente uma garota de cosplay aparece na sua porta alegando ser um cupido que possui um caderno mágico chamado Kiss note, e que devido a um pequeno deslize, a vida DELA, e pasme, sua VIDA SEXUAL correm perigo caso VOCÊ não arrume uma namorada em 24 horas. É essa a enrascada na qual Seiji Aino acaba se metendo, e se você não achar a situação complicada o suficiente, imagine que seu primeiro alvo é uma maluca psicopata, e que as coisas não param por aí.",
-      "recomendacao": "Baixa prioridade",
-      "onde_ver": [
-        "Crunchyroll"
-      ],
-      "ordem": null,
-      "data_lancamento": "06/04/2017",
-      "estudio": [
-        "Zexcs"
-      ],
-      "classificacao_indicativa": 14,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": "Incompleto"
-    },
-    {
-      "id": 163,
-      "titulo_referencia": "Love, Chunibyo & Other Delusions",
-      "id_anilist": [
-        14741,
-        16934,
-        18671,
-        98762
-      ],
-      "dublagem": "não dublado",
-      "filmes": 2,
-      "generos": [
-        "comédia romântica",
-        "comédia",
-        "romance",
-        "escolar",
-        "fofo",
-        "slice of life"
-      ],
-      "sinopse": "Todos tivemos aquela fase na escola da qual não nos orgulhamos, para alguns pode ter sido pintar as unhas de preto, para outros pode ter sido correr com os braços para trás. Porém existem casos graves de dissociação de identidade, onde as pessoas continuavam a acreditar nas próprias fantasias mesmo no ensino médio, assim sendo apelidadas de Chuunibyou. Com isso em mente, nós conhecemos Yuuta Togashi, um ex-Chuunibyou que busca apagar seu passado a todo custo para poder aproveitar uma vida normal de ensino médio, porém, seu passado parece voltar para atormentá-lo em forma de uma garota fofa com Chuunibyou e que insiste em recrutá-lo para seu exército de magos lendários (brincar com ela). Sendo assim agora nosso reabilitado rapaz terá que aturar as esquisitices de sua companheira de alto nível (de problemas mentais)",
-      "recomendacao": "Alta prioridade",
-      "onde_ver": [],
-      "ordem": null,
-      "data_lancamento": "04/10/2012",
-      "estudio": [
-        "Kyoto Animation"
-      ],
-      "classificacao_indicativa": 12,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": null
-    },
-    {
-      "id": 164,
-      "titulo_referencia": "Love, Election and Chocolate",
-      "id_anilist": [
-        12175
-      ],
-      "dublagem": "não dublado",
-      "filmes": 0,
-      "generos": [
-        "escolar",
-        "romance",
-        "comédia romântica",
-        "comédia",
-        "harém",
-        "drama"
-      ],
-      "sinopse": "Época de eleição para o conselho estudantil e a candidata favorita propõe diversas mudanças, incluindo a abolição de clubes inúteis. Por algum motivo desconhecido, os membros do clube de Degustação Culinária se sentem ameaçados, e se veem obrigados a concorrer à presidência. O que eles não esperavam é a bagunça que iria se desenrolar, uma cheia de amor, eleição e chocolate (cinema).",
-      "recomendacao": "Baixa prioridade",
-      "onde_ver": [],
-      "ordem": null,
-      "data_lancamento": "06/07/2012",
-      "estudio": [
-        "AIC Build"
-      ],
-      "classificacao_indicativa": 14,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": "Finalizado"
-    },
-    {
-      "id": 165,
-      "titulo_referencia": "Made in Abyss",
-      "id_anilist": [
-        97986,
-        101343,
-        101344,
-        100643,
-        114745
-      ],
-      "dublagem": "dublado",
-      "filmes": 2,
-      "generos": [
-        "aventura",
-        "ação",
-        "distopia",
-        "drama",
-        "fantasia",
-        "fem-protag",
-        "fofo",
-        "good vibes",
-        "mistério",
-        "sci-fi",
-        "sobrenatural",
-        "tensão",
-        "violência"
-      ],
-      "sinopse": "O Abismo, uma cratera colossal e misteriosa que perfura a Terra a profundidades até então desconhecidas pela humanidade. Lar de criaturas, flora, civilizações e tecnologias misteriosas, ela naturalmente atrai diversos exploradores curiosos, esses apelidados de Mergulhadores e ranqueados por cores de apitos com base em sua experiência. E assim nós temos Riko, uma jovem aventureira que decide finalmente partir para o abismo em busca de sua mãe desaparecida junto de seu novo amigo ciborgue com amnésia. O que pode dar de errado?",
-      "recomendacao": "Alta prioridade",
-      "onde_ver": [
-        "Crunchyroll"
-      ],
-      "ordem": null,
-      "data_lancamento": "07/07/2017",
-      "estudio": [
-        "Kinema Citrus"
-      ],
-      "classificacao_indicativa": 18,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": null
-    },
-    {
-      "id": 166,
-      "titulo_referencia": "Magical Senpai",
-      "id_anilist": [
-        105074
-      ],
-      "dublagem": "não dublado",
-      "filmes": 0,
-      "generos": [
-        "comédia romântica",
-        "comédia",
-        "ecchi",
-        "educativo",
-        "romance",
-        "slice of life"
-      ],
-      "sinopse": "Você é um calouro do primeiro ano do ensino médio e precisa se matricular em algum dos clubes escolares contra sua vontade, e assim, você decide ir em busca de um clube que exija o mínimo de esforço. Na busca, você acaba achando algo estranho: um clube de mágica, onde a líder é uma veterana esquisita que acha que sabe fazer mágica, mas que no fim sempre acaba falhando de formas constrangedoras (e surpreendentemente safadas). Mas sei lá né, parece divertido.",
-      "recomendacao": "Baixa prioridade",
-      "onde_ver": [
-        "Crunchyroll"
-      ],
-      "ordem": null,
-      "data_lancamento": "10/07/2019",
-      "estudio": [
-        "LIDENFILMS"
-      ],
-      "classificacao_indicativa": 14,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": null
-    },
-    {
-      "id": 167,
-      "titulo_referencia": "Makeine: Too Many Losing Heroines!",
-      "id_anilist": [
-        171457,
-        189796
-      ],
-      "dublagem": "não dublado",
-      "filmes": 0,
-      "generos": [
-        "comédia romântica",
-        "comédia",
-        "harém",
-        "escolar",
-        "romance",
-        "slice of life"
-      ],
-      "sinopse": "Kazuhiko Nukumizu se considera apenas um coadjuvante com uma vida de estudante pacata, apenas ponderando como seria viver uma comédia romântica como nos animes (Bom, você não vai adivinhar o que acontece). Após acabar acidentalmente testemunhando um dos maiores foras da humanidade, Nukumizu conhece Anna, a garota que tomou um terrível fora de seu amigo de infância, e que agora começa a usar o pobre rapaz para desabafar. Após isso a relação dos dois vai se aprofundando enquanto eles se encontram com mais garotas em situações parecidas. Assim formando um estranho clube de perdedoras... e seu amigo com bons conselhos?",
-      "recomendacao": "Alta prioridade",
-      "onde_ver": [
-        "Crunchyroll"
-      ],
-      "ordem": null,
-      "data_lancamento": "13/07/2024",
-      "estudio": [
-        "A-1 Pictures"
-      ],
-      "classificacao_indicativa": 14,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": null
-    },
-    {
-      "id": 168,
-      "titulo_referencia": "Maoyu: Archenemy & Hero",
-      "id_anilist": [
-        14833
-      ],
-      "dublagem": "não dublado",
-      "filmes": 0,
-      "generos": [
-        "romeu e julieta",
-        "administração",
-        "aventura",
-        "ação",
-        "drama",
-        "fantasia",
-        "romance"
-      ],
-      "sinopse": "Após finalmente fazer seu caminho até o boss final, nosso herói acaba descobrindo que 'o' Rei demônio, na verdade é uma linda dama que busca a ajuda dele para manter a prosperidade entre as raças. Ela mesma nunca quis eliminar a raça humana, e mesmo eles teriam muito a perder com o fim da guerra. Sendo assim, o guerreiro decide cooperar com o diabo devido a seus argumentos e sua natureza surpreendentemente gentil (mas tb né, com 2 argumento daquele taman-). Mas parece que essa simples cooperação começa a evoluir para algo a mais.",
-      "recomendacao": "Média prioridade",
-      "onde_ver": [
-        "Crunchyroll"
-      ],
-      "ordem": null,
-      "data_lancamento": "05/01/2013",
-      "estudio": [
-        "Arms"
-      ],
-      "classificacao_indicativa": 14,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": null
-    },
-    {
-      "id": 169,
-      "titulo_referencia": "MARRIAGETOXIN",
-      "id_anilist": [
-        199547
-      ],
-      "dublagem": "não dublado",
-      "filmes": 0,
-      "generos": [
-        "comédia romântica",
-        "aventura",
-        "ação",
-        "comédia",
-        "criminal",
-        "ecchi",
-        "harém",
-        "paranormal",
-        "romance",
-        "super poderes"
-      ],
-      "sinopse": "Nas sombras de uma sociedade movida pelo sangue derramado em conflitos, assassinos perpetuam seus legados em famílias que passam suas técnicas originais de geração em geração. E entre as mais prestigiadas está o Clã Gero, reverenciados por suas técnicas extremamente refinadas de envenenamento, mas que atualmente passam por um problema inusitado: Seu herdeiro não pretende possuir descendentes (ou pelo menos não até ele achar uma mulher que ame). Mas a situação muda quando decidem casar sua irmã (lésbica) com um homem para perpetuar o clã em seu lugar caso ele continue de gracinha. Sem escolha, Hikaru Gero junto de seu novo amig'o' experiente vai em busca de uma pretendente digna e principalmente... tornar ele digno dela.",
-      "recomendacao": "Média prioridade",
-      "onde_ver": [
-        "Crunchyroll"
-      ],
-      "ordem": null,
-      "data_lancamento": "07/04/2026",
-      "estudio": [
-        "Bones Film"
-      ],
-      "classificacao_indicativa": 14,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": null
-    },
-    {
-      "id": 170,
-      "titulo_referencia": "Masamune-kun's Revenge",
-      "id_anilist": [
-        21857
-      ],
-      "dublagem": "não dublado",
-      "filmes": 0,
-      "generos": [
-        "comédia romântica",
-        "comédia",
-        "ecchi",
-        "escolar",
-        "harém",
-        "romance"
-      ],
-      "sinopse": "Dizem que o pior que ela pode dizer é 'Não', mas nosso pobre garoto Masamune Makabe descobriu em primeira mão o quão cruel é essa mentira. Após ser apelidado de Porquinho e rejeitado de maneira brutal, Masamune decide dedicar sua vida a se vingar da patricinha, passa por aquelas transformações de pós-término e fica bonitão a tempo da sua estreia no ensino médio. E por pura COINCIDÊNCIA, na escola, ele acaba se reencontrando com a tal patricinha: Aki Adagaki, que obviamente não reconhece o rapaz completamente mudado. Com os astros alinhados, ele finalmente tem a oportunidade perfeita para concretizar seu plano, ou era isso que ele pensava. Uma misteriosa carta é encontrada em seu armário, cujo remetente anônimo insinua conhecer seu passado sombrio e parece ser uma ameaça para seu plano incrível.",
-      "recomendacao": "Baixa prioridade",
-      "onde_ver": [
-        "Crunchyroll"
-      ],
-      "ordem": null,
-      "data_lancamento": "05/01/2017",
-      "estudio": [
-        "Silver Link"
-      ],
-      "classificacao_indicativa": 14,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": null
-    },
-    {
-      "id": 171,
-      "titulo_referencia": "MASHLE: MAGIC AND MUSCLES",
-      "id_anilist": [
-        151801,
-        166610,
-        177704
-      ],
-      "dublagem": "dublado",
-      "filmes": 0,
-      "generos": [
-        "fantasia",
-        "aventura",
-        "ação",
-        "comédia",
-        "escolar",
-        "family friendly",
-        "magia",
-        "porrada",
-        "shounen"
-      ],
-      "sinopse": "Nesse mundo de fantasia, todas as pessoas nascem com marcas no rosto que identificam sua capacidade mágica, decidindo se você é ou não digno de seguir o caminho de se tornar um grande mago. Porém existe uma única exceção: Mash, um rapaz desprovido de marcas e qualquer tipo de poder mágico, uma estranha condição que força o pobre rapaz a se esconder na floresta para não ser capturado como uma aberração. O que ninguém esperava é que o tédio faria com que o garoto dedicasse todo seu tempo malhando e se fortalecendo... algo que claramente acaba passando do ponto. Porém sua paz é interrompida por uma série de eventos que acabam forçando o jovem a frequentar uma escola de magia com a condição de se tornar um estudante de honra, onde o Saitama Jr. passa a usar sua força sobre-humana para disfarçar sua falta de magia. É o ditado: só usa magia quem não se garante no soco.",
-      "recomendacao": "Alta prioridade",
-      "onde_ver": [
-        "Crunchyroll"
-      ],
-      "ordem": null,
-      "data_lancamento": "08/04/2023",
-      "estudio": [
-        "A-1 Pictures"
-      ],
-      "classificacao_indicativa": 12,
-      "manual_titulo": null,
-      "manual_capa": null,
-      "manual_episodios": null,
-      "manual_status": null
+        {
+          "id": 147,
+          "titulo_referencia": "Kaguya-sama: Love is War",
+          "id_anilist": [
+            101921,
+            112641,
+            125367,
+            151384,
+            194884,
+            205081
+          ],
+          "dublagem": "dublado",
+          "filmes": 3,
+          "generos": [
+            "romance",
+            "comédia romântica",
+            "comédia",
+            "escolar",
+            "fofo",
+            "slice of life",
+            "drama"
+          ],
+          "sinopse": "De origem humilde, Miyuki conquistou a presidência do conselho estudantil da escola mais prestigiada do Japão após uma longa e dura trajetória. Já a vice-presidente, Kaguya, é naturalmente uma dos maiores prodíos do país e herdeira de uma multimilionária. Os dois são exemplos de perfeição, o orgulho da escola, e os alunos os adoram por suas personalidades descoladas e maduras. Só que ninguém imagina que, apesar das origens de cada um, eles vêm cultivando interess um pelo outro.  Mas infelizmente, o puro orgulho e a falta de experiência dos dois não os deixam expressar isso de maneira honesta. A única saída é fazer o outro se confessar primeiro. Afinal, o amor é uma guerra, e quem se confessar perde.",
+          "recomendacao": "Alta prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": {
+            "conselho": "",
+            "sequencia": [
+              101921,
+              112641,
+              125367,
+              151384,
+              194884,
+              205081
+            ]
+          },
+          "data_lancamento": "12/01/2019",
+          "estudio": [
+            "A-1 Pictures"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": 37,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 148,
+          "titulo_referencia": "Kaiju No. 8",
+          "id_anilist": [
+            153288,
+            178754,
+            204362
+          ],
+          "dublagem": "dublado",
+          "filmes": 1,
+          "generos": [
+            "neo shounen",
+            "shounen",
+            "ação",
+            "comédia",
+            "drama",
+            "fantasia moderna",
+            "romance",
+            "sci-fi",
+            "super poderes",
+            "paranormal",
+            "distopia"
+          ],
+          "sinopse": "Em uma sociedade assolada por constantes ataques de Kaijus, diversos grupos governamentais trabalham juntos para manter a ordem. E entre eles está a pobre e esquecida equipe de limpeza, que esquarteja e dá fim aos cadáveres colossais. Kafka Hibino, de 32 anos, é um desses faxineiros e até hoje sonha em ser um soldado de elite para combater os monstros ao lado de Mina Ashino, sua amiga de infância que atualmente ocupa um dos maiores cargos da linha de frente. Porém, quando kafka está prestes a fazer sua última tentativa de alistamento, ele acaba sendo possuído por um poder misterioso que lhe concede a capacidade de se transformar em um kaiju humanoide do mais alto escalão de combate. Agora, com seu novo amigo, o faxineiro entra no exército para lutar contra esses monstros usando seu poder em segredo de seus novos colegas (para evitar virar mais um cadáver para seus amigos limparem).",
+          "recomendacao": "Alta prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "13/04/2024",
+          "estudio": [
+            "Production I.G"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 149,
+          "titulo_referencia": "Kakegurui",
+          "id_anilist": [
+            98314,
+            100876
+          ],
+          "dublagem": "dublado",
+          "filmes": 0,
+          "generos": [
+            "jogos mentais",
+            "ecchi",
+            "escolar",
+            "esporte",
+            "mistério"
+          ],
+          "sinopse": "Tal qual uma escola pública brasileira, a Hakkaou Private Academy prepara seus alunos para o mundo real: de dia a escola funciona normalmente, mas de noite vira um fodendo cassino. Como todos ali são de famílias ricas, a proposta é que desenvolvam lábia e sagacidade apostando dinheiro com seus colegas e, assim, se tornem herdeiros capazes de tocar os negócios da família. Para manter a ordem, existem 3 regras: seja qual for a aposta, ela deve ser cumprida; se for pego trapaceando, você perde instantaneamente; e se acumular muitas dívidas... você perde sua alforria. Assustador, né? A não ser que você tenha fetiche em adrenalina e aposta... definitivamente assustador.",
+          "recomendacao": "Baixa prioridade",
+          "onde_ver": [
+            "Netflix"
+          ],
+          "ordem": null,
+          "data_lancamento": "01/07/2017",
+          "estudio": [
+            "MAPPA"
+          ],
+          "classificacao_indicativa": 16,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 150,
+          "titulo_referencia": "Kaze no Stigma",
+          "id_anilist": [
+            1691
+          ],
+          "dublagem": "dublado",
+          "filmes": 0,
+          "generos": [
+            "ação",
+            "sobrenatural",
+            "romance",
+            "mistério",
+            "drama"
+          ],
+          "sinopse": "Por ter herdado poderes de vento em vez de fogo e ainda ser solado pela prima mais nova, Kazuma é expulso em desgraça do famigerado clã Kannagi ainda criança. Porém muitos anos se passam, e é registrado um estranho número de membros do clã sendo assassinados por magia de vento. Os Kannagi rapidamente passam a suspeitar que Kazuma possa ter voltado para se vingar deles. Agora ele é obrigado a voltar para casa e trabalhar com a herdeira (sua prima) para achar o verdadeiro culpado e assim livrar sua barra. Mas é claro que não fará isso sem tentar farmar aura e... seduzir a prima?",
+          "recomendacao": "Baixa prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "11/04/2007",
+          "estudio": [
+            "Gonzo"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 151,
+          "titulo_referencia": "Kemono Jihen",
+          "id_anilist": [
+            114085
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "sobrenatural",
+            "criminal",
+            "shounen",
+            "ação",
+            "super poderes",
+            "violência"
+          ],
+          "sinopse": "Kohachi Inugami, um detetive especializado em casos sobrenaturais, está a caminho de um vilarejo distante para investigar um caso da possível aparição de um chupa cu- cabra. Durante sua estadia, ele conhece Dorotabu, um jovem curioso com claros sinais de abuso e exclusão, e decide recrutá-lo como ajudante temporário. Durante a investigação, o jovem descobre sua própria natureza e percebe que o monstro responsável pelo caso é ele mesmo. Porém, o detetive logo o corrige, explicando ao jovem que existem muitas outras pessoas com origens sobrenaturais como ele, inclusive o próprio Kohachi, que se revela um derivado de Tanuki. Resolvido o caso, ele oferece a Dorotabu um cargo de assistente em sua agência, para que o garoto encontre um novo propósito enquanto descobre mais sobre suas origens.",
+          "recomendacao": "Média prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "10/01/2021",
+          "estudio": [
+            "Ajia-Do"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 152,
+          "titulo_referencia": "Kemono Michi: Rise Up",
+          "id_anilist": [
+            107339
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "isekai",
+            "slice of life",
+            "ação",
+            "fantasia",
+            "furry",
+            "comédia",
+            "brainrot",
+            "ecchi"
+          ],
+          "sinopse": "Para proteger seu reino de uma terrível ameaça, a princesa realiza um ritual para invocar o mais forte guerreiro de um mundo paralelo. O que ela não esperava era trazer Genzou Shibata, o fodendo campeão mundial dos pesos pesados em luta livre, que, para azar da pobre princesa, está pouco se fudendo para esse papinho de herói. A verdade é que Genzou sempre sonhou em abrir uma pet shop e passar a vida rodeado de animais fofos, mas precisou ganhar dinheiro com seu incrível talento de lutador. Agora, finalmente, ele se encontra livre das amarras da sociedade, e para melhorar, nesse novo mundo existe uma enorme variação de animais espetaculares! e... Furrys, calmo ai.",
+          "recomendacao": "Baixa prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "02/10/2019",
+          "estudio": [
+            "ENGI"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 153,
+          "titulo_referencia": "KENGAN ASHURA Part I",
+          "id_anilist": [
+            100891,
+            111048,
+            146638,
+            169692
+          ],
+          "dublagem": "dublado",
+          "filmes": 0,
+          "generos": [
+            "porrada",
+            "ação",
+            "cgi",
+            "comédia",
+            "drama",
+            "mistério",
+            "esporte",
+            "violência"
+          ],
+          "sinopse": "No mundo das grandes empresas, negócios são fechados com reuniões formais e muita persuasão, ou pelo menos é o que as pessoas normais pensam. Aqui, os acordos são fechados através de duelos travados por gladiadores recrutados por ambos os lados, uma cultura criada há muitas gerações como método para resolver conflitos entre os nobres. Quem descobre isso é Kazuo Yamashita, um pobre pai solteiro de meia-idade que, sem esperar, é envolvido nesses esquemas e ganha um gladiador de estimação para lutar no lugar de seu chefe. Ele só não contava com a dificuldade de lidar com Ouma Tokita, um lutador desconhecido, mas com uma força digna do título de 'Ashura'. Agora os dois precisam trabalhar em equipe para cumprir as misteriosas expectativas de seu chefe enquanto se fortalecem a cada batalha.",
+          "recomendacao": "Veja o mangá",
+          "onde_ver": [
+            "Netflix"
+          ],
+          "ordem": null,
+          "data_lancamento": "31/07/2019",
+          "estudio": [
+            "Larx Entertainment"
+          ],
+          "classificacao_indicativa": null,
+          "manual_titulo": "Kengan Ashura",
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Finalizado"
+        },
+        {
+          "id": 154,
+          "titulo_referencia": "Kiznaiver",
+          "id_anilist": [
+            21421
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "mistério",
+            "drama",
+            "romance",
+            "comédia",
+            "escolar",
+            "paranormal",
+            "sci-fi"
+          ],
+          "sinopse": "'Para alcançar a paz, os humanos devem compartilhar sua dor': esse é o lema do Kizuna Project, que busca uma tecnologia capaz de conectar as pessoas e acabar com os conflitos. Para completar a pesquisa, é iniciado um experimento em que 7 jovens excêntricos são raptad- convidados a compartilhar seus fardos como Kiznaivers. E entre eles está Katsuhira Agata, um rapaz de passado nebuloso que perdeu a capacidade de sentir dor, o que moldou sua personalidade complacente e indiferente. Forçado a participar, ele decide aproveitar a oportunidade para entender melhor as pessoas enquanto tenta recuperar seus sentimentos.",
+          "recomendacao": "Média prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "09/04/2016",
+          "estudio": [
+            "Trigger"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Finalizado"
+        },
+        {
+          "id": 155,
+          "titulo_referencia": "Komi Can’t Communicate",
+          "id_anilist": [
+            133965,
+            142984
+          ],
+          "dublagem": "dublado",
+          "filmes": 0,
+          "generos": [
+            "comédia romântica",
+            "comédia",
+            "romance",
+            "slice of life",
+            "escolar",
+            "fofo"
+          ],
+          "sinopse": "HitoHito Tadano é um cara mediano cujo único objetivo é desfrutar sua nova vida no ensino médio. Pelo menos era esse o plano, até o destino cruzar seu caminho com o de Shouko Komi, a super estrela da escola, uma garota de aparência fenomenal e personalidade fria e reservada. Só que Tadano, um rapaz muito perspicaz e bom em ler o clima, percebe que toda essa frieza é, na verdade, ansiedade social: Komi é na realidade uma garota muito amável e amigável, mas sofre de um transtorno sério que a impede de se comunicar com aqueles ao seu redor. Comovido, ele decide usar suas capacidades comunicativas para ajudá-la a realizar o sonho de fazer 100 amigos, que acaba de cair para 99. O que os dois não esperavam é que essa escola é basicamente um hospício.",
+          "recomendacao": "Alta prioridade",
+          "onde_ver": [
+            "Netflix"
+          ],
+          "ordem": null,
+          "data_lancamento": "07/10/2021",
+          "estudio": [
+            "OLM"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 156,
+          "titulo_referencia": "KONOSUBA -God's blessing on this wonderful world!",
+          "id_anilist": [
+            21202,
+            21699,
+            102976,
+            136804,
+            187924
+          ],
+          "dublagem": "dublado",
+          "filmes": 3,
+          "generos": [],
+          "sinopse": "Após sofrer uma morte patética, Kazuma Satou vai parar no limbo, diante de uma bela deusa. Ela oferece duas opções: reencarnar normalmente (chato) ou ir para um mundo de fantasia (super legal), levando uma 'trapaça' de sua escolha, para lutar contra o mal etc. Depois de escolher sabiamente, Kazuma ecolha a própria deusa Aqua como sua tapaça! Porém, para seu infortúnio, fora de seu posto ela não passa de um peso morto. Agora os dois terão que formar uma equipe atrapalhada junto de uma maga maluca e uma cavaleira masoquista para embarcar em uma jornada e... não morrer de fome.",
+          "recomendacao": "Média prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "14/01/2016",
+          "estudio": [
+            "Studio Deen"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": 31,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 157,
+          "titulo_referencia": "Kubo Won't Let Me Be Invisible",
+          "id_anilist": [
+            148969
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "fofo",
+            "comédia romântica",
+            "romance",
+            "comédia",
+            "slice of life",
+            "escolar"
+          ],
+          "sinopse": "Facilmente confundido com um elemento de cenário, Junta Shiraishi só quer desfrutar sua estreia no ensino médio. Porém, uma estranha circunstância o torna praticamente invisível para quem está ao seu redor. Mas existe alguém que faz questão de notá-lo: sua colega de classe Nagisa Kubo, que se recusa a deixar o garoto em paz.",
+          "recomendacao": "Média prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "11/01/2023",
+          "estudio": [
+            "Pine Jam"
+          ],
+          "classificacao_indicativa": "Livre",
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 158,
+          "titulo_referencia": "LAZARUS",
+          "id_anilist": [
+            167336
+          ],
+          "dublagem": "dublado",
+          "filmes": 0,
+          "generos": [
+            "ação",
+            "mistério",
+            "criminal",
+            "delinquente",
+            "distopia",
+            "sci-fi"
+          ],
+          "sinopse": "O ano é 2052, e uma súbita notícia choca o mundo: Deniz Skinner revela que seu remédio Hapna, supostamente um analgésico perfeito, era na verdade um veneno extremamente elaborado. Todos que tomaram a droga começarão a morrer em 1 mês, a menos que consigam a cura que está com ele. Em outras palavras, Deniz propõe um pega-pega valendo a vida de milhares de pessoas em protesto contra o rumo podre da humanidade. Em resposta, o governo forma um esquadrão descartável para localizá-lo e persegui-lo, composto por criminosos e gente envolvida com o crime (basicamente o Esquadrão Suicida). Entre eles se destaca um BRASILEIRO muito pilantra que tem fetiche em escapar de prisões.",
+          "recomendacao": "Alta prioridade",
+          "onde_ver": [
+            "HBO Max"
+          ],
+          "ordem": null,
+          "data_lancamento": "06/04/2025",
+          "estudio": [
+            "MAPPA"
+          ],
+          "classificacao_indicativa": 16,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Finalizado"
+        },
+        {
+          "id": 159,
+          "titulo_referencia": "Link Click",
+          "id_anilist": [
+            126403,
+            136484,
+            170166,
+            191832
+          ],
+          "dublagem": "dublado",
+          "filmes": 0,
+          "generos": [
+            "viagem no tempo",
+            "sobrenatural",
+            "criminal",
+            "ação",
+            "drama",
+            "mistério",
+            "super poderes"
+          ],
+          "sinopse": "Indo contra todas as forças do universo, vamos falar do primeiro e único anime chinês bom: Dizem que uma foto vale mais que mil palavras, logo, ela pode esconder inúmeros segredos. Corre o boato de que há uma loja de fotografias, administrada por uma bruxa, capaz de revelá-los. Mas a verdade é que a loja conta com Cheng Xiaoshi e Lu Guang, dois amigos com poderes misteriosos que permitem ver o momento da foto pelos olhos do fotógrafo: Xiaoshi entra em ação e Lu Guang o guia para que não cometa erros. Porém, viajar ao passado é arriscado, e uma pequena alteração pode fud- acabar com a nossa linha do tempo. Por isso, 2 regras: você só tem 12 horas e NADA DE MUDAR O PASSADO... mesmo que ele possa ser doloroso.",
+          "recomendacao": "Alta prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "30/04/2021",
+          "estudio": [
+            "LAN Studio"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 160,
+          "titulo_referencia": "Lookism",
+          "id_anilist": [
+            158539
+          ],
+          "dublagem": "dublado",
+          "filmes": 0,
+          "generos": [
+            "sobrenatural",
+            "ação",
+            "comédia",
+            "delinquente",
+            "drama",
+            "escolar",
+            "harém",
+            "porrada",
+            "romance"
+          ],
+          "sinopse": "Já desejou acordar em um corpo diferente? Um corpo atraente, forte e atlético... Uma fantasia bem depreciativa, mas que vira realidade para Park Hyung Suk. Nosso menino Park, que não passava de mais uma vítima de bullying por ser feio pra caralho, misteriosamente desperta totalmente mudado logo antes de começar a vida em uma nova escola. Como não é trouxa, decide aproveitar ao máximo essa fase feliz e popular. Mas, como o mundo não é um morango, há uma condição: toda vez que dorme, ele acorda no outro corpo, alternando entre o original e o bonitão, no lugar onde os deixou. E, como se não bastasse, parece haver mais uma regra: atrair confusão.",
+          "recomendacao": "Baixa prioridade",
+          "onde_ver": [
+            "Netflix"
+          ],
+          "ordem": null,
+          "data_lancamento": "08/12/2022",
+          "estudio": [
+            "Studio Mir"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 161,
+          "titulo_referencia": "Love After World Domination",
+          "id_anilist": [
+            132010
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "romeu e julieta",
+            "ação",
+            "comédia",
+            "comédia romântica",
+            "criminal",
+            "ecchi",
+            "fantasia moderna",
+            "fofo",
+            "romance"
+          ],
+          "sinopse": "O que aconteceria se o Ranger vermelho se apaixonasse por uma comandante do exército do mal? Bom, tá aí a resposta.",
+          "recomendacao": "Média prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "08/04/2022",
+          "estudio": [
+            "Project No.9"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 162,
+          "titulo_referencia": "Love Tyrant",
+          "id_anilist": [
+            21517
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "harém",
+            "comédia romântica",
+            "comédia",
+            "ecchi",
+            "escolar",
+            "romance",
+            "sobrenatural"
+          ],
+          "sinopse": "Imagine a seguinte situação: você tranquilo em casa, até que uma garota de cosplay aparece na sua porta alegando ser um cupido com um caderno mágico chamado Kiss note. E devido a um pequeno deslize, a vida DELA e, pasme, sua VIDA SEXUAL correm perigo caso VOCÊ não arrume uma namorada em 24 horas. É nessa enrascada que Seiji Aino se mete. E, se você ainda não achou a situação complicada o suficiente, saiba que o primeiro alvo dele é uma maluca psicopata (e quando eu digo 'primeiro', é porque não será o último).",
+          "recomendacao": "Baixa prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "06/04/2017",
+          "estudio": [
+            "Zexcs"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Incompleto"
+        },
+        {
+          "id": 163,
+          "titulo_referencia": "Love, Chunibyo & Other Delusions",
+          "id_anilist": [
+            14741,
+            16934,
+            18671,
+            98762
+          ],
+          "dublagem": "não dublado",
+          "filmes": 2,
+          "generos": [
+            "comédia romântica",
+            "comédia",
+            "romance",
+            "escolar",
+            "fofo",
+            "slice of life"
+          ],
+          "sinopse": "Todos tivemos na escola aquela fase da qual não nos orgulhamos: para alguns, pintar as unhas de preto; para outros, correr com os braços para trás. Mas existem casos graves de dissociação de identidade, em que a pessoa continua acreditando nas próprias fantasias mesmo depois do ensino fundamental: são os chamados Chuunibyou. Com isso em mente, conhecemos Yuuta Togashi, um ex-Chuunibyou que tenta apagar o passado a todo custo para ter um ensino médio normal. Só que esse passado volta para atormentá-lo na forma de uma garota fofa com Chuunibyou, que insiste em recrutá-lo para seu exército de magos lendários (brincar com ela). Agora nosso reabilitado rapaz terá que aturar as esquisitices de sua companheira de alto nível (de problemas mentais).",
+          "recomendacao": "Alta prioridade",
+          "onde_ver": [],
+          "ordem": null,
+          "data_lancamento": "04/10/2012",
+          "estudio": [
+            "Kyoto Animation"
+          ],
+          "classificacao_indicativa": 12,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": null
+        },
+        {
+          "id": 164,
+          "titulo_referencia": "Love, Election and Chocolate",
+          "id_anilist": [
+            12175
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "escolar",
+            "romance",
+            "comédia romântica",
+            "comédia",
+            "harém",
+            "drama"
+          ],
+          "sinopse": "É época de eleição para o conselho estudantil, e o candidato favorito propõe diversas mudanças, incluindo a abolição de clubes inúteis. Por algum motivo desconhecido, os membros do clube de Degustação Culinária se sentem ameaçados e se veem obrigados a concorrer à presidência para evitar esse destino. O que eles não esperavam era a bagunça que viria, cheia de amor, eleição e chocolate (cinema).",
+          "recomendacao": "Baixa prioridade",
+          "onde_ver": [],
+          "ordem": null,
+          "data_lancamento": "06/07/2012",
+          "estudio": [
+            "AIC Build"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": "Finalizado"
+        },
+        {
+          "id": 165,
+          "titulo_referencia": "Made in Abyss",
+          "id_anilist": [
+            97986,
+            101343,
+            101344,
+            100643,
+            114745
+          ],
+          "dublagem": "dublado",
+          "filmes": 2,
+          "generos": [
+            "aventura",
+            "ação",
+            "distopia",
+            "drama",
+            "fantasia",
+            "fem-protag",
+            "fofo",
+            "good vibes",
+            "mistério",
+            "sci-fi",
+            "sobrenatural",
+            "tensão",
+            "violência"
+          ],
+          "sinopse": "O Abismo é uma cratera colossal e misteriosa que perfura a Terra até profundidades ainda desconhecidas pela humanidade. Lar de criaturas, flora, civilizações e tecnologias enigmáticas, ele naturalmente atrai exploradores curiosos, apelidados de Mergulhadores e ranqueados pela cor de seus apitos conforme a experiência. E assim temos Riko, uma jovem aventureira que decide finalmente descer o abismo em busca da mãe desaparecida, junto de seu novo amigo, um ciborgue com amnésia. O que pode dar errado?",
+          "recomendacao": "Alta prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "07/07/2017",
+          "estudio": [
+            "Kinema Citrus"
+          ],
+          "classificacao_indicativa": 18,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": null
+        },
+        {
+          "id": 166,
+          "titulo_referencia": "Magical Senpai",
+          "id_anilist": [
+            105074
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "comédia romântica",
+            "comédia",
+            "ecchi",
+            "educativo",
+            "romance",
+            "slice of life"
+          ],
+          "sinopse": "Você é um calouro do ensino médio e, contra a sua vontade, precisa se matricular em algum clube escolar. Assim, decide ir atrás de um que exija o mínimo de esforço. No caminho, acaba achando algo estranho: um clube de mágica liderado por uma veterana esquisita que acha que sabe fazer truques, mas sempre acaba falhando de formas constrangedoras (e surpreendentemente safadas). Mas sei lá né, parece divertido.",
+          "recomendacao": "Baixa prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "10/07/2019",
+          "estudio": [
+            "LIDENFILMS"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": null
+        },
+        {
+          "id": 167,
+          "titulo_referencia": "Makeine: Too Many Losing Heroines!",
+          "id_anilist": [
+            171457,
+            189796
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "comédia romântica",
+            "comédia",
+            "harém",
+            "escolar",
+            "romance",
+            "slice of life"
+          ],
+          "sinopse": "Kazuhiko Nukumizu se considera só um coadjuvante com uma pacata vida de estudante, que no máximo pondera como seria viver uma comédia romântica de anime (bom, você não vai adivinhar o que acontece). Ao testemunhar por acidente um dos maiores foras da humanidade, ele conhece Anna, a garota que acaba de ser terrivelmente rejeitada pelo amigo de infância e que passa a usar o pobre rapaz para desabafar. A relação dos dois vai se aprofundando enquanto encontram mais garotas em situações parecidas, formando um estranho clube de perdedoras... e seu amigo com bons conselhos?",
+          "recomendacao": "Alta prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "13/07/2024",
+          "estudio": [
+            "A-1 Pictures"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": null
+        },
+        {
+          "id": 168,
+          "titulo_referencia": "Maoyu: Archenemy & Hero",
+          "id_anilist": [
+            14833
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "romeu e julieta",
+            "administração",
+            "aventura",
+            "ação",
+            "drama",
+            "fantasia",
+            "romance"
+          ],
+          "sinopse": "Depois de finalmente chegar ao boss final, nosso herói descobre que 'o' Rei demônio é, na verdade, uma linda dama que busca a ajuda dele para manter a prosperidade entre as raças. Ela nunca quis eliminar a raça humana, e até os próprios humanos teriam muito a perder com o fim da guerra. Diante dos argumentos e da natureza surpreendentemente gentil da moça, o guerreiro decide cooperar com o diabo (mas tb né, com 2 argumento daquele taman-). Só que essa simples cooperação começa a evoluir para algo mais.",
+          "recomendacao": "Média prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "05/01/2013",
+          "estudio": [
+            "Arms"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": null
+        },
+        {
+          "id": 169,
+          "titulo_referencia": "MARRIAGETOXIN",
+          "id_anilist": [
+            199547
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "comédia romântica",
+            "aventura",
+            "ação",
+            "comédia",
+            "criminal",
+            "ecchi",
+            "harém",
+            "paranormal",
+            "romance",
+            "super poderes"
+          ],
+          "sinopse": "Nas sombras de uma sociedade movida pelo sangue derramado em conflitos, famílias de assassinos transmitem suas técnicas originais de geração em geração. Entre as mais prestigiadas está o Clã Gero, reverenciado por seus refinadíssimos métodos de envenenamento, mas que vive um problema inusitado: o herdeiro não pretende ter descendentes, pelo menos não com qualqeur uma. A situação aperta quando decidem que, se ele continuar de gracinha, sua irmã (lésbica) será casada com um homem para perpetuar o clã no lugar dele. Sem escolha, Hikaru Gero e seu novo amig'o' expert em romance vão em busca de uma pretendente digna, e principalmente... tornar ele digno dela.",
+          "recomendacao": "Média prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "07/04/2026",
+          "estudio": [
+            "Bones Film"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": null
+        },
+        {
+          "id": 170,
+          "titulo_referencia": "Masamune-kun's Revenge",
+          "id_anilist": [
+            21857
+          ],
+          "dublagem": "não dublado",
+          "filmes": 0,
+          "generos": [
+            "comédia romântica",
+            "comédia",
+            "ecchi",
+            "escolar",
+            "harém",
+            "romance"
+          ],
+          "sinopse": "Dizem que o pior que ela pode dizer é 'Não', mas nosso pobre garoto Masamune Makabe descobriu em primeira mão quão cruel é essa mentira. Apelidado de Porquinho e rejeitado de maneira brutal, ele decide dedicar a vida a se vingar da patricinha: passa por aquela transformação de pós-término e fica bonitão a tempo de estrear no ensino médio para retribuir o fora que ele tomou. Por pura COINCIDÊNCIA, ele acaba se reencontranado com Aki Adagaki, a mesma garota de anos atás, e que agora, está em sua turma e não reconhece o rapaz completamente mudado. Com os astros alinhados, chegou a oportunidade perfeita, ou era isso que ele pensava. Em seu armário surge uma carta misteriosa, cujo remetente anônimo insinua conhecer seu passado sombrio e parece ameaçar seu plano incrível.",
+          "recomendacao": "Baixa prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "05/01/2017",
+          "estudio": [
+            "Silver Link"
+          ],
+          "classificacao_indicativa": 14,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": null
+        },
+        {
+          "id": 171,
+          "titulo_referencia": "MASHLE: MAGIC AND MUSCLES",
+          "id_anilist": [
+            151801,
+            166610,
+            177704
+          ],
+          "dublagem": "dublado",
+          "filmes": 0,
+          "generos": [
+            "fantasia",
+            "aventura",
+            "ação",
+            "comédia",
+            "escolar",
+            "family friendly",
+            "magia",
+            "porrada",
+            "shounen"
+          ],
+          "sinopse": "Nesse mundo de fantasia, todas as pessoas nascem com marcas no rosto que revelam sua capacidade mágica e decidem se você é ou não digno de seguir o caminho para se tornar um grande mago. Porém, existe uma única exceção: Mash, um rapaz desprovido de marcas e de qualquer poder mágico, uma estranha condição que obriga o pobre garoto a se esconder na floresta para não ser capturado como aberração. O que ninguém esperava é que o tédio faria o garoto dedicar todo o seu tempo a malhar e se fortalecer... algo que claramente passou do ponto. Até que sua paz é interrompida por uma série de eventos que o forçam a frequentar em uma escola de magia, e ainda por cima com a condição de virar um estudante de honra! Agora, o Saitama Jr. terá que usar sua força sobre-humana para disfarçar sua falta de magia. É o ditado: só usa magia quem não se garante no soco.",
+          "recomendacao": "Alta prioridade",
+          "onde_ver": [
+            "Crunchyroll"
+          ],
+          "ordem": null,
+          "data_lancamento": "08/04/2023",
+          "estudio": [
+            "A-1 Pictures"
+          ],
+          "classificacao_indicativa": 12,
+          "manual_titulo": null,
+          "manual_capa": null,
+          "manual_episodios": null,
+          "manual_status": null
+
+
     },
     {
       "id": 172,
