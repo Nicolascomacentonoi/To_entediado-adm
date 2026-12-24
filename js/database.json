@@ -24,7 +24,7 @@
       "ordem": null,
       "data_lancamento": "01/09/2024",
       "estudio": [
-        "PINE JAM"
+        "Pine Jam"
       ],
       "classificacao_indicativa": "Livre",
       "manual_titulo": null,
@@ -88,7 +88,7 @@
       "estudio": [
         "A-1 Pictures"
       ],
-      "classificacao_indicativa": "16",
+      "classificacao_indicativa": 16,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -124,7 +124,7 @@
       "estudio": [
         "J.C.Staff"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -166,7 +166,7 @@
       "estudio": [
         "J.C.Staff"
       ],
-      "classificacao_indicativa": "16",
+      "classificacao_indicativa": 16,
       "manual_titulo": "A Certain Scientific Accelerator",
       "manual_capa": "imagens_manuais/A Certain Scientific Accelerator.jpg",
       "manual_episodios": 12,
@@ -297,7 +297,7 @@
       "estudio": [
         "Felix Film"
       ],
-      "classificacao_indicativa": "10",
+      "classificacao_indicativa": 10,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -328,7 +328,7 @@
       "estudio": [
         "Diomedéa"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -361,7 +361,7 @@
       "estudio": [
         "White Fox"
       ],
-      "classificacao_indicativa": "18",
+      "classificacao_indicativa": 18,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -391,7 +391,7 @@
       "ordem": null,
       "data_lancamento": "04/04/2017",
       "estudio": [
-        "Lidenfilms"
+        "LIDENFILMS"
       ],
       "classificacao_indicativa": 14,
       "manual_titulo": null,
@@ -426,7 +426,7 @@
       "estudio": [
         "TMS Entertainment"
       ],
-      "classificacao_indicativa": "16",
+      "classificacao_indicativa": 16,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -455,7 +455,7 @@
       "estudio": [
         "Kyoto Animation"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -485,7 +485,7 @@
       "estudio": [
         "Brain's Base"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -518,7 +518,7 @@
       "estudio": [
         "Project No.9"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -552,7 +552,7 @@
       "estudio": [
         "P.A. Works"
       ],
-      "classificacao_indicativa": "16",
+      "classificacao_indicativa": 16,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -583,7 +583,7 @@
       "estudio": [
         "J.C.Staff"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -610,7 +610,7 @@
       "estudio": [
         "Doga Kobo"
       ],
-      "classificacao_indicativa": "12",
+      "classificacao_indicativa": 12,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -640,7 +640,7 @@
       "estudio": [
         "Maho Film"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -674,7 +674,7 @@
       "estudio": [
         "J.C.Staff"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -709,9 +709,9 @@
       "data_lancamento": "08/07/2019",
       "estudio": [
         "asread.",
-        "studio MOTHER"
+        "Studio MOTHER"
       ],
-      "classificacao_indicativa": "16",
+      "classificacao_indicativa": 16,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -728,7 +728,6 @@
       "generos": [
         "ação",
         "escolar",
-        "comédia",
         "comédia",
         "ecchi",
         "harém"
@@ -780,7 +779,7 @@
       "estudio": [
         "Lerche"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -818,9 +817,10 @@
       "ordem": null,
       "data_lancamento": "07/04/2013",
       "estudio": [
-        "Wit Studio, MAPPA"
+        "WIT Studio",
+        "MAPPA"
       ],
-      "classificacao_indicativa": "18",
+      "classificacao_indicativa": 18,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -867,9 +867,10 @@
       },
       "data_lancamento": "09/01/2001",
       "estudio": [
-        "TMS Entertainment, Netflix Animation"
+        "TMS Entertainment",
+        "Netflix Animation"
       ],
-      "classificacao_indicativa": "18",
+      "classificacao_indicativa": 18,
       "manual_titulo": "Baki",
       "manual_capa": "imagens_manuais/Baki.jpg",
       "manual_episodios": null,
@@ -968,7 +969,7 @@
       "estudio": [
         "Orange"
       ],
-      "classificacao_indicativa": "18",
+      "classificacao_indicativa": 18,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -1003,7 +1004,7 @@
         "Pierrot",
         "Pierrot Plus"
       ],
-      "classificacao_indicativa": "12",
+      "classificacao_indicativa": 12,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -1054,12 +1055,13 @@
       },
       "data_lancamento": "07/10/1997",
       "estudio": [
-        "OLM, GEMBA"
+        "OLM",
+        "GEMBA"
       ],
-      "classificacao_indicativa": "18",
+      "classificacao_indicativa": 18,
       "manual_titulo": null,
       "manual_capa": null,
-      "manual_episodios": "49",
+      "manual_episodios": 49,
       "manual_status": "Incompleto"
     },
     {
@@ -1151,7 +1153,7 @@
       "estudio": [
         "Gonzo"
       ],
-      "classificacao_indicativa": "16",
+      "classificacao_indicativa": 16,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -1188,7 +1190,7 @@
       "estudio": [
         "Pierrot"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -1230,7 +1232,7 @@
       "estudio": [
         "Pierrot"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -1245,9 +1247,9 @@
       ],
       "dublagem": "dublado",
       "filmes": 0,
-      "generos": ["fantasia moderna",
+      "generos": [
+        "fantasia moderna",
         "sobrenatural",
-
         "ação",
         "paranormal",
         "sci-fi",
@@ -1265,7 +1267,7 @@
       "ordem": null,
       "data_lancamento": "04/04/2015",
       "estudio": [
-        "BONES"
+        "Bones"
       ],
       "classificacao_indicativa": 16,
       "manual_titulo": null,
@@ -1300,7 +1302,7 @@
       "estudio": [
         "Brain's Base"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -1324,8 +1326,7 @@
         "ação",
         "sobrenatural",
         "comédia",
-        "ecchi",
-        "shounen"
+        "ecchi"
       ],
       "sinopse": "Rin era apenas um garoto comum que foi criado por um padre e se tornou um jovem gentil, mas violento. Porém, seu mundo vira de ponta-cabeça quando ele descobre a existência de demônios e que ele, inclusive, é o próprio filho de Satã. Recusando-se a obedecer ao seu pai de sangue, Rin decide treinar para se tornar um exorcista forte o suficiente pra cobrar a pensão.",
       "recomendacao": "Média prioridade",
@@ -1348,7 +1349,7 @@
         "A-1 Pictures",
         "Studio VOLN"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -1378,7 +1379,7 @@
       "estudio": [
         "8bit"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": "Blue Lock",
       "manual_capa": null,
       "manual_episodios": null,
@@ -1408,7 +1409,7 @@
       "estudio": [
         "Seven Arcs"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -1442,7 +1443,7 @@
       "estudio": [
         "Trigger"
       ],
-      "classificacao_indicativa": "12",
+      "classificacao_indicativa": 12,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -1644,7 +1645,7 @@
       "manual_episodios": null,
       "manual_status": "Incompleto"
     },
-{
+    {
       "id": 49,
       "titulo_referencia": "Carnival Phantasm",
       "id_anilist": [
@@ -1913,7 +1914,7 @@
         "drama",
         "comédia"
       ],
-      "sinopse": "Ikki é o aluno de mais baixo rank em uma escola de cavaleiros mágicos e que, por acaso, acaba irritando uma estudante de alto nível que também é uma princesa. Agora, sem escolha, Ikki é forçado a participar de um duelo contra a garota e, para apimentar a disputa, ela propõe apostar suas alforrias, sendo o vencedor o novo “mestre” do perdedor, e bom... acho que vocês já sabem quem ganha.",
+      "sinopse": "Ikki é o aluno de mais baixo rank em uma escola de cavaleiros mágicos que, por acaso, acaba irritando uma estudante de alto nível que também é uma princesa. Agora, sem escolha, Ikki é forçado a participar de um duelo contra a garota e, para apimentar a disputa, ela propõe apostar suas alforrias, sendo o vencedor o novo “mestre” do perdedor, e bom... acho que vocês já sabem quem ganha.",
       "recomendacao": "Baixa prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -2235,11 +2236,11 @@
         "tensão",
         "sci-fi"
       ],
-      "sinopse": "A Ultimate Academy é uma escola peculiar que reúne os maiores prodígios de diferentes nichos, independentemente de qual seja (e acredite quando eu digo QUALQUER um). E entre esses gênios, Naegi é o “Ultimate sortudo” que misteriosamente acaba acordando dentro de sua escola, e logo ele percebe que há algo de muito errado acontecendo. Explorando mais um lugar, Naegi encontra outros 15 alunos que estão tão perdidos quanto ele, isso até “ELE” aparecer: um bizarro urso de pelúcia alto chamado Monokuma, que explica que todos ali reunidos estão em cativeiro e que, para escapar, terão que participar de um pequeno joguinho: “Para alguém escapar, essa pessoa terá que cometer um ASSASSINATO, e se o assassino não for expulso na reunião, todos morrem e ele poderá escapar. Mas se ele for descoberto, ele sofrerá uma brutal execução.”",
+      "sinopse": "A Ultimate Academy é uma escola peculiar que reúne os maiores prodígios de diferentes nichos, independentemente de qual seja (e acredite quando eu digo QUALQUER um). E entre esses gênios, Naegi é o “Ultimate sortudo” que misteriosamente acaba acordando dentro de sua escola, e logo ele percebe que há algo de muito errado acontecendo. Explorando mais o lugar, Naegi encontra outros 15 alunos que estão tão perdidos quanto ele, isso até “ELE” aparecer: um bizarro urso de pelúcia alto chamado Monokuma, que explica que todos ali reunidos estão em cativeiro e que, para escapar, terão que participar de um pequeno joguinho: “Para alguém escapar, essa pessoa terá que cometer um ASSASSINATO, e se o assassino não for expulso na reunião, todos morrem e ele poderá escapar. Mas se ele for descoberto, ele sofrerá uma brutal execução.”",
       "recomendacao": "Alta prioridade",
       "onde_ver": [
         "Crunchyroll",
-        "Youtube"
+        "YouTube"
       ],
       "ordem": {
         "conselho": "Presta atenção: algumas partes da lore de Danganronpa se encontram exclusivamente nos jogos, então você terá que ou jogá-los, ou ver gameplay. E, se você for ver o anime, veja pela Crunchyroll, que ordena as 3 temporadas de forma organizada. Sendo assim, a ordem é: Danganronpa: Trigger Happy Havoc (jogo ou anime); Danganronpa 2: Goodbye Despair (jogo); Danganronpa 3: Despair Arc (anime); Danganronpa 3: Future Arc (anime); Danganronpa 3: Hope Arc (anime); Danganronpa V3: Killing Harmony (jogo); Danganronpa 2.5 Nagito Komaeda Sekai no Hakaimoto. Esses são os que têm anime:",
@@ -2538,7 +2539,6 @@
       "dublagem": "dublado",
       "filmes": 0,
       "generos": [
-
         "jogos mentais",
         "sobrenatural",
         "criminal",
@@ -2586,7 +2586,7 @@
       "estudio": [
         "Trigger"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -3486,7 +3486,7 @@
       "manual_episodios": 26,
       "manual_status": "Finalizado"
     },
-{
+    {
       "id": 96,
       "titulo_referencia": "Fire Force",
       "id_anilist": [
@@ -3516,13 +3516,14 @@
       "onde_ver": [
         "Crunchyroll"
       ],
-       "ordem": {
+      "ordem": {
         "conselho": "Na verdade, essa série é 100% independente, mas, só por curiosidade, saiba que esse é um prólogo de Soul Eater, então... eu achei mais legal ver nessa ordem:",
-        "sequencia": [        3588,105310,
-        114236,
-        149118,
-        179062
-
+        "sequencia": [
+          3588,
+          105310,
+          114236,
+          149118,
+          179062
         ]
       },
       "data_lancamento": "06/07/2019",
@@ -3567,7 +3568,7 @@
       "estudio": [
         "J.C.Staff"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -3635,16 +3636,14 @@
       ],
       "sinopse": "Mithril é uma organização militar secreta que protege o mundo de ameaças terroristas e de torcidas organizadas. Para isso, eles recrutam jovens soldados altamente treinados e os enviam em missões perigosas ao redor do mundo. Um desses soldados é Sousuke, que é enviado para proteger Kaname, uma estudante do ensino médio que possui uma misteriosa habilidade de extremo valor e que nem ela sabe que tem. Sousuke deve se infiltrar na escola de Kaname e protegê-la de qualquer ameaça enquanto enfrenta o maior terror de qualquer adolescente: se adaptar e sobreviver ao ensino médio.",
       "recomendacao": "Média prioridade",
-      "onde_ver": [
-
-      ],
-       "ordem": {
+      "onde_ver": [],
+      "ordem": {
         "conselho": "Esse anime possui 4 temporadas, sendo 3 sérias e de ação e UMA de comédia. A única que possui dublagem é a 2ª temporada (a de comédia):",
         "sequencia": [
-                  71,
-        72,
-        73,
-        21451
+          71,
+          72,
+          73,
+          21451
         ]
       },
       "data_lancamento": "08/01/2002",
@@ -3685,9 +3684,7 @@
       ],
       "sinopse": "Misteriosamente, após ser transportado para outro mundo, Mo Fan se encontra em um mundo beeem similar ao de onde veio, onde sua vida continua pobre e miserável, com um pequeno diferencial de que aquele mundo possui magos, magia e magos que soltam magias. Chegando à sua nova escola, Mo Fan descobre que todos possuem um certo nível de compatibilidade mágica, e que eles têm que descobrir isso ao alisar uma bola mágica. Quando chega sua vez, a turma acaba se distraindo com um aluno de outra turma com um poder muito raro e, enquanto isso, nosso protagonista tira um poder mais raro ainda. Agora, Mo Fan desenvolve o objetivo de se tornar um mago bem-sucedido para sair da miséria enquanto descobre os mistérios por trás de seu isekai.",
       "recomendacao": "Chinês",
-      "onde_ver": [
-
-      ],
+      "onde_ver": [],
       "ordem": null,
       "data_lancamento": "01/09/2016",
       "estudio": [
@@ -3831,7 +3828,7 @@
       "estudio": [
         "Pine Jam"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -3906,21 +3903,21 @@
       "onde_ver": [
         "Crunchyroll"
       ],
-       "ordem": {
+      "ordem": {
         "conselho": "Seguinte, esse daqui tem MUIIITO filler, então, se você quiser uma experiência otimizada, eu recomendo que você siga esse guia para os episódios: https://ovicio.com.br/guia-como-assistir-gintama-em-ordem-cronologica-sem-fillers/",
-        "sequencia": [        918,
-        7472,
-        9969,
-        15417,
-        15335,
-        20996,
-        97889,
-        99714,
-        100784,
-        101925,
-        126819,
-        114129
-
+        "sequencia": [
+          918,
+          7472,
+          9969,
+          15417,
+          15335,
+          20996,
+          97889,
+          99714,
+          100784,
+          101925,
+          126819,
+          114129
         ]
       },
       "data_lancamento": "04/04/2006",
@@ -3949,7 +3946,6 @@
         "ecchi",
         "romance",
         "drama"
-
       ],
       "sinopse": "Repentinamente, Shuuichi recebe um misterioso poder capaz de transformá-lo em uma espécie de fantasia de mascote superpoderosa. E, a fim de manter esse segredo, ele opta por esconder isso o máximo possível. Isso até que Claire Aoki, uma garota que tinha acabado de ser salva pelo mascote, descubra a identidade do rapaz e ameace expô-lo caso ele não a ajude. Agora, ambos buscam descobrir a verdade por trás do desaparecimento da irmã de Claire e da origem dos poderes de Shuuichi.",
       "recomendacao": "Média prioridade",
@@ -4073,8 +4069,8 @@
       "dublagem": "dublado",
       "filmes": 0,
       "generos": [
-                "jogos mentais",
-                "criminal",
+        "jogos mentais",
+        "criminal",
         "aventura",
         "ação",
         "comédia",
@@ -4089,7 +4085,7 @@
       "ordem": null,
       "data_lancamento": "02/06/2020",
       "estudio": [
-        "Wit Studio"
+        "WIT Studio"
       ],
       "classificacao_indicativa": 16,
       "manual_titulo": null,
@@ -4145,27 +4141,27 @@
         "mecha",
         "aventura",
         "ação",
-        "comédia","distopia",
+        "comédia",
+        "distopia",
         "drama",
         "ecchi",
         "paranormal",
         "romance",
-    "sci-fi",
-    "shounen",
-    "super poderes"
-        ]
-      ,
-    "sinopse": "Em um mundo onde a humanidade só conhece a escuridão e a sujeira do subsolo, Simon é apenas um jovem minerador talentoso e sem ambições que vive sendo atormentado por seu colega Kamina, que possui a ambição de subir até a superfície e conquistar sua liberdade. Porém, tudo muda quando Simon acaba encontrando um pequeno mecha soterrado e, subitamente, tem sua vila invadida por uma fera gigante, situação na qual ele é forçado a usar seu novo brinquedo para proteger sua casa e seus amigos. Agora, líderes da tropa de resistência, Simon e Kamina se unem aos rebeldes para tomar a Terra de volta das mãos das bestas humanoides, usando seus mechas roubados e sua determinação espiral.",
+        "sci-fi",
+        "shounen",
+        "super poderes"
+      ],
+      "sinopse": "Em um mundo onde a humanidade só conhece a escuridão e a sujeira do subsolo, Simon é apenas um jovem minerador talentoso e sem ambições que vive sendo atormentado por seu colega Kamina, que possui a ambição de subir até a superfície e conquistar sua liberdade. Porém, tudo muda quando Simon acaba encontrando um pequeno mecha soterrado e, subitamente, tem sua vila invadida por uma fera gigante, situação na qual ele é forçado a usar seu novo brinquedo para proteger sua casa e seus amigos. Agora, líderes da tropa de resistência, Simon e Kamina se unem aos rebeldes para tomar a Terra de volta das mãos das bestas humanoides, usando seus mechas roubados e sua determinação espiral.",
       "recomendacao": "Alta prioridade",
       "onde_ver": [
         "Netflix"
       ],
-       "ordem": {
+      "ordem": {
         "conselho": "Bom, aqui você possui 3 opções: ver o anime, ver os 2 filmes (remake do anime) ou ver tudo. Eu recomendo a última opção, mas aí vai da sua disposição:",
         "sequencia": [
-                  2001,
-        4107,
-        4565
+          2001,
+          4107,
+          4565
         ]
       },
       "data_lancamento": "01/04/2007",
@@ -4231,11 +4227,11 @@
       "onde_ver": [
         "Crunchyroll"
       ],
-       "ordem": {
+      "ordem": {
         "conselho": "A obra em si é um prequel de Barakamon, mas ambas são perfeitamente independentes:",
         "sequencia": [
-                  21626,
-        20722
+          21626,
+          20722
         ]
       },
       "data_lancamento": "08/07/2016",
@@ -4272,7 +4268,7 @@
       "estudio": [
         "LIDENFILMS"
       ],
-      "classificacao_indicativa": "10",
+      "classificacao_indicativa": 10,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -4299,7 +4295,7 @@
       "ordem": null,
       "data_lancamento": "08/04/2016",
       "estudio": [
-        "Deen"
+        "Studio Deen"
       ],
       "classificacao_indicativa": 14,
       "manual_titulo": null,
@@ -4466,7 +4462,8 @@
         "distopia",
         "ação",
         "romance",
-        "violência","tensão"
+        "violência",
+        "tensão"
       ],
       "sinopse": "O quão sensual pode ser um apocalipse zumbi? A história acompanha a trajetória de um grupo de estudantes sobreviventes que parecem mais afligidos por triângulos amorosos do que pelos zumbis em si.",
       "recomendacao": "Baixa prioridade",
@@ -4490,7 +4487,6 @@
       "id_anilist": [
         124080,
         163132
-
       ],
       "dublagem": "dublado",
       "filmes": 0,
@@ -4501,7 +4497,6 @@
         "fofo",
         "comédia",
         "comédia romântica"
-
       ],
       "sinopse": "Hori é uma estudante de alto prestígio, sendo conhecida por seu carisma, inteligência e beleza. Só que, por trás disso, Hori esconde um lado caseiro e “rústico” que ela tem vergonha de mostrar aos amigos. Porém, seu segredo é comprometido assim que seu irmãozinho acaba levando um misterioso rapaz cheio de tatuagens e piercings que revela ser, na verdade, o colega quieto e reservado de Hori: Miyamura. Parece que não era só a garota que escondia um lado selvagem.",
       "recomendacao": "Alta prioridade",
@@ -4612,11 +4607,15 @@
       ],
       "ordem": {
         "conselho": "Aqui você tem duas opções: a versão original de 1999, ou a versão remake mais atual de 2011. Eu recomendo a segunda, que é mais completa:",
-        "sequencia": [136, 11061]
+        "sequencia": [
+          136,
+          11061
+        ]
       },
       "data_lancamento": "02/10/2011",
       "estudio": [
-        "Nippon Animation, Madhouse"
+        "Nippon Animation",
+        "Madhouse"
       ],
       "classificacao_indicativa": 14,
       "manual_titulo": "Hunter X Hunter",
@@ -4737,7 +4736,7 @@
         "slice of life",
         "fofo"
       ],
-      "sinopse": "Enquanto fugia de agiotas, Charlotte acaba na porta de Allen, um feiticeiro tão poderoso que carrega o título de lorde demônio. Allen então ajuda a jovem e acaba se solidarizando com ela depois de ouvir sua trágica história de vida. Agora, depois de contratá-la como empregada, cabe ao lorde demônio ensinar à garota sobre as coisas boas da vida.",
+      "sinopse": "Enquanto fugia de agiotas, Charlotte acaba na porta de Allen, um feiticeiro tão poderoso que carrega o título de lorde demônio. Allen então ajuda a jovem e acaba se solidarizando com ela depois de ouvir sua trágica história de vida. Agora, depois de contratá-la como empregada, cabe ao lorde demônio ensinar à garota as coisas boas da vida.",
       "recomendacao": "Baixa prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -4849,7 +4848,7 @@
       "estudio": [
         "Maho Film"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -4881,13 +4880,13 @@
       "estudio": [
         "ENGI"
       ],
-      "classificacao_indicativa": "12",
+      "classificacao_indicativa": 12,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
       "manual_status": "Incompleto"
     },
-{
+    {
       "id": 135,
       "titulo_referencia": "In Another World With My Smartphone",
       "id_anilist": [
@@ -4934,7 +4933,6 @@
         "sobrenatural",
         "mistério",
         "romance",
-        "sobrenatural",
         "comédia",
         "drama",
         "violência",
@@ -4957,7 +4955,7 @@
       "manual_episodios": null,
       "manual_status": "Incompleto"
     },
-{
+    {
       "id": 137,
       "titulo_referencia": "Interviews with Monster Girls",
       "id_anilist": [
@@ -5073,7 +5071,7 @@
         "slice of life",
         "sobrenatural"
       ],
-      "sinopse": "Nobu é um misterioso buteco japonês que serve deliciosos pratos e bebidas para qualquer um que se considere cliente. E quando eu digo “qualquer um”, eu me refiro até a pessoas de um mundo paralelo. Junto de sua adorável garçonete Shinobu, Nobuyuki busca sempre servir o prato certo para seus clientes antiquados, atraindo, assim, fama entre pessoas de todas as classes que buscam experimentar os pratos inovadores de Nobu.",
+      "sinopse": "Nobu é um misterioso boteco japonês que serve deliciosos pratos e bebidas para qualquer um que se considere cliente. E quando eu digo “qualquer um”, eu me refiro até a pessoas de um mundo paralelo. Junto de sua adorável garçonete Shinobu, Nobuyuki busca sempre servir o prato certo para seus clientes antiquados, atraindo, assim, fama entre pessoas de todas as classes que buscam experimentar os pratos inovadores de Nobu.",
       "recomendacao": "Média prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -5136,7 +5134,6 @@
         "romance",
         "comédia",
         "ecchi"
-
       ],
       "sinopse": "“Setsuna” é um homem completamente desprovido de memórias ou roupas que acaba acordando na praia de uma ilha chamada Urashima. Lá, ele começa a se lembrar brevemente de seu objetivo: ele é um viajante no tempo que está tentando salvar uma garota. E, para isso, ele terá que investigar os mistérios daquela ilha enquanto tenta se lembrar de seu passado (no caso, futuro). No processo, ele acaba se envolvendo com uma garota chamada Rinne, que desperta alguns sentimentos estranhos em Setsuna, que logo assume que ela é a garota a ser salva. Não só isso, mas ele também vai conhecendo outros habitantes e descobre segredos cabulosos envolvendo experimentos e viagem no tempo.",
       "recomendacao": "Média prioridade",
@@ -5190,7 +5187,8 @@
       "id_anilist": [
         20474,
         14719,
-        20799,21450,
+        20799,
+        21450,
         102883,
         131942,
         146722,
@@ -5288,28 +5286,27 @@
         "slice of life",
         "drama"
       ],
-      "sinopse": " Miiyuki, vindo de origem humilde, conquistou o cargo de presidente do conselho estudantil da escola mais prestigiada do Japão após uma longa e dura tragetória, enquanto a vice presidente Kaguya é herdeira de uma das maiores empresas do Japão. Esses dois são um exemplo de perfeição e o orgulho da escola, além de serem adorados pelos alunos por suas personalidades descoladas e maduras. Porém o que as pessoas não imaginam é que apesar de suas origens, ambos acabam cultivando um interesse crescente um pelo outro, que infelizmente, não conseguem expressar de maneira honesta por puro orgulho e falta de experiência. Sendo assim, ambos não vem outra alternativa se não fazer o outro se confessar primeiro, afinal, o amor é uma guerra, e quem se confessar perde. ",
+      "sinopse": "Miyuki, vindo de origem humilde, conquistou o cargo de presidente do conselho estudantil da escola mais prestigiada do Japão após uma longa e dura trajetória, enquanto a vice-presidente Kaguya é herdeira de uma das maiores empresas do Japão. Esses dois são um exemplo de perfeição e o orgulho da escola, além de serem adorados pelos alunos por suas personalidades descoladas e maduras. Porém o que as pessoas não imaginam é que apesar de suas origens, ambos acabam cultivando um interesse crescente um pelo outro, que infelizmente, não conseguem expressar de maneira honesta por puro orgulho e falta de experiência. Sendo assim, ambos não veem outra alternativa senão fazer o outro se confessar primeiro, afinal, o amor é uma guerra, e quem se confessar perde.",
       "recomendacao": "Alta prioridade",
       "onde_ver": [
         "Crunchyroll"
       ],
-        "ordem": {
+      "ordem": {
         "conselho": "",
         "sequencia": [
-                  101921,
-        112641,
-        125367,
-        151384,
-        194884,
-        205081
-
+          101921,
+          112641,
+          125367,
+          151384,
+          194884,
+          205081
         ]
       },
       "data_lancamento": "12/01/2019",
       "estudio": [
         "A-1 Pictures"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": 37,
@@ -5338,7 +5335,7 @@
         "paranormal",
         "distopia"
       ],
-      "sinopse": "Em uma sociedade assolada por ataques constantes de Kaijus, existem diversos grupos governamentais responsáveis por conter essas ameaças, e entre eles, está a esquecida e pobre equipe de limpeza responsável por esquartejar e se livrar dos cadáveres colossais. Kafka Hibino tem 32 anos e é um desses faxineiros que até hoje sonha em se tornar um soldado de elite para lutar contra esses monstros junto de sua amiga de infância Mina Ashino, que atualmente, é uma dos maiores soldados do exército. Porém, quando Kafka estava prestes a prestar sua ultima tentativa de se alistar, ele acaba sendo possuido por um poder misterioso que lhe concede a capacidade de se tornar um kaiju humanoide de mais alto escalão em poder de luta. Agora junto de seu novo amigo, Kafka se junta ao exército para lutar contra Kaijus enquanto esconde seu poder pra não virar o trabalho de sua antiga equipe (entendeu? porque eles limpam Kaijus mortos). ",
+      "sinopse": "Em uma sociedade assolada por ataques constantes de Kaijus, existem diversos grupos governamentais responsáveis por conter essas ameaças, e entre eles, está a esquecida e pobre equipe de limpeza responsável por esquartejar e se livrar dos cadáveres colossais. Kafka Hibino tem 32 anos e é um desses faxineiros que até hoje sonha em se tornar um soldado de elite para lutar contra esses monstros junto de sua amiga de infância Mina Ashino, que atualmente, é um dos maiores soldados do exército. Porém, quando Kafka estava prestes a prestar sua última tentativa de se alistar, ele acaba sendo possuído por um poder misterioso que lhe concede a capacidade de se tornar um kaiju humanoide de mais alto escalão em poder de luta. Agora junto de seu novo amigo, Kafka se junta ao exército para lutar contra Kaijus enquanto esconde seu poder pra não virar o trabalho de sua antiga equipe (entendeu? porque eles limpam Kaijus mortos).",
       "recomendacao": "Alta prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -5370,7 +5367,7 @@
         "esporte",
         "mistério"
       ],
-      "sinopse": "Similar a uma escola pública brasileira, a escola Hakkaou Private Academy prepara seus alunos para o mundo real, operando normalmente durante o dia, mas se transformando em um fodendo cassino de noite. A escola propõe que os estudantes, por serem todos de famílias ricas, devem desenvolver lábia e sagacidade apostando dinheiro com seus colegas, para assim, se tornarem herdeiros capazes de tocar os negócios da família. E para manter a ordem, exitem 3 regras: indepente da aposta, ela deve ser cumprida; você perde instântaneamente se for pego trapaceando; e se você acumular muitas dívidas... você perde sua alforria. Assustador né? A não ser que você tenha fetiche em adrenalina de aposta... é bem estranho mesmo",
+      "sinopse": "Similar a uma escola pública brasileira, a escola Hakkaou Private Academy prepara seus alunos para o mundo real, operando normalmente durante o dia, mas se transformando em um fodendo cassino de noite. A escola propõe que os estudantes, por serem todos de famílias ricas, devem desenvolver lábia e sagacidade apostando dinheiro com seus colegas, para assim, se tornarem herdeiros capazes de tocar os negócios da família. E para manter a ordem, existem 3 regras: independente da aposta, ela deve ser cumprida; você perde instantaneamente se for pego trapaceando; e se você acumular muitas dívidas... você perde sua alforria. Assustador, né? A não ser que você tenha fetiche em adrenalina de aposta... é bem estranho mesmo.",
       "recomendacao": "Baixa prioridade",
       "onde_ver": [
         "Netflix"
@@ -5400,9 +5397,8 @@
         "romance",
         "mistério",
         "drama"
-
       ],
-      "sinopse": "Por ter herdado poderes de vento ao invés de fogo, Kazuma acaba sendo expulso do famigerado clã Kannagi em desgraça depois de ser solado por sua prima mais nova. Porém, anos se passam e é registrado um estranho números de membros do clã Kanngi sendo mortos por magia de vento, que rapidamente passam a suspeitar que Kazuma possa estar se vingando do clã. Agora, depois de muito tempo, Kazuma é obrigado a voltar para casa e trabalhar com a herdeira (sua prima) para achar o verdadeiro culpado. Mas é claro que ele não fará isso sem farmar aura e... seduzir a prima? ",
+      "sinopse": "Por ter herdado poderes de vento em vez de fogo, Kazuma acaba sendo expulso do famigerado clã Kannagi em desgraça depois de ser solado por sua prima mais nova. Porém, anos se passam e é registrado um estranho número de membros do clã Kannagi sendo mortos por magia de vento, que rapidamente passam a suspeitar que Kazuma possa estar se vingando do clã. Agora, depois de muito tempo, Kazuma é obrigado a voltar para casa e trabalhar com a herdeira (sua prima) para achar o verdadeiro culpado. Mas é claro que ele não fará isso sem farmar aura e... seduzir a prima?",
       "recomendacao": "Baixa prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -5434,7 +5430,7 @@
         "super poderes",
         "violência"
       ],
-      "sinopse": "Kohachi Inugami é um detetive especializado em casos sobrenaturais, e se encontra a caminho de um vilarejo distante para investigar um caso de uma possível aparição de um chupa cu- cabra. Durante sua estadia, Kohachi se encontra com um jovem curioso e decide recruta-lo como ajudante temporário, o rapaz se chama Dorotabu e apresenta claros sinais de abuso e exclusão. Ao longo da investigação, Dorotabu descobre sua própria natureza e percebe que ele mesmo é o monstro responsável pelo caso, porém logo é corrigido pelo detetive que explica para o jovem que existem muitas outras pessoas com origens sobrenaturais como ele, incluindo o próprio Kohachi que se revela ser um derivado de Tanuki. Após desvendarem o caso, Kohachi oferece para Dorotabou um cargo de assistente em sua agência, para que assim ele possa achar um novo propósito enquanto descobre mais sobre sua origem.",
+      "sinopse": "Kohachi Inugami é um detetive especializado em casos sobrenaturais, e se encontra a caminho de um vilarejo distante para investigar um caso de uma possível aparição de um chupa cu- cabra. Durante sua estadia, Kohachi se encontra com um jovem curioso e decide recrutá-lo como ajudante temporário, o rapaz se chama Dorotabu e apresenta claros sinais de abuso e exclusão. Ao longo da investigação, Dorotabu descobre sua própria natureza e percebe que ele mesmo é o monstro responsável pelo caso, porém logo é corrigido pelo detetive que explica para o jovem que existem muitas outras pessoas com origens sobrenaturais como ele, incluindo o próprio Kohachi que se revela ser um derivado de Tanuki. Após desvendarem o caso, Kohachi oferece para Dorotabu um cargo de assistente em sua agência, para que assim ele possa achar um novo propósito enquanto descobre mais sobre sua origem.",
       "recomendacao": "Média prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -5468,7 +5464,7 @@
         "brainrot",
         "ecchi"
       ],
-      "sinopse": "Afim de proteger seu reino de uma terrível ameaça, a princesa acaba realizando um ritual paa invocar o mais forte guerreiro de um mundo paralelo, o que ela não esperava era invocar Genzou Shibata, o fodendo campeão de peso pesado mudial em luta livre, que para o azar da pobre princesa, parecia estar pouco se fodendo para esse papinho de herói. A verdade é que Genzou sempre sonhou em abrir uma pet shop e passar sua vida rodeado de animais fofos, mas foi forçado a ganhar dinheiro usando seu incrível talento como lutador. Porém agora ele finalmente está no lugar certo, um mundo onde ele pode ser amigo de demi-humanos e... acaricia-los? Pera isso ta ficando estranho.",
+      "sinopse": "A fim de proteger seu reino de uma terrível ameaça, a princesa acaba realizando um ritual para invocar o mais forte guerreiro de um mundo paralelo, o que ela não esperava era invocar Genzou Shibata, o fodendo campeão de peso pesado mundial em luta livre, que para o azar da pobre princesa, parecia estar pouco se fodendo para esse papinho de herói. A verdade é que Genzou sempre sonhou em abrir uma pet shop e passar sua vida rodeado de animais fofos, mas foi forçado a ganhar dinheiro usando seu incrível talento como lutador. Porém agora ele finalmente está no lugar certo, um mundo onde ele pode ser amigo de demi-humanos e... acariciá-los? Pera, isso tá ficando estranho.",
       "recomendacao": "Baixa prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -5505,8 +5501,8 @@
         "esporte",
         "violência"
       ],
-      "sinopse": "No mundo das grandes empresas, acordos e negócios são fechados através reuniões formais e muita persuasão, ou pelo menos é isso que as pessoas normais pensam. Nesse mundo, as acordos são fechados através de duelos travados por gladiadores recrutados por ambos os lados, acontece que essa cultura foi criada a muitas gerações atrás como um método para resolver conflitos e acordos entres os nobres. E quem acaba descobrindo isso é Kazuo Yamashita, um pobre pai solteiro de meia idade que é inesperadamente envolvido nesses esquemas e acaba recebendo um gladiador de estimação para participar desses duelos no lugar de seu chefe. O que Yamashita não esperava seria a dificuldade em lidar com Ouma Tokita, um gladiador desconhecido mas que possui uma força digna do titulo de 'Ashura'. Agora os dois são obrigados a trabalhar em equipe para cumprir com as misteriosas expectativas do chefe enquanto se fortalecem ao longo das batalhas",
-    "recomendacao": "Veja o mangá",
+      "sinopse": "No mundo das grandes empresas, acordos e negócios são fechados através de reuniões formais e muita persuasão, ou pelo menos é isso que as pessoas normais pensam. Nesse mundo, os acordos são fechados através de duelos travados por gladiadores recrutados por ambos os lados, acontece que essa cultura foi criada há muitas gerações atrás como um método para resolver conflitos e acordos entre os nobres. E quem acaba descobrindo isso é Kazuo Yamashita, um pobre pai solteiro de meia-idade que é inesperadamente envolvido nesses esquemas e acaba recebendo um gladiador de estimação para participar desses duelos no lugar de seu chefe. O que Yamashita não esperava seria a dificuldade em lidar com Ouma Tokita, um gladiador desconhecido mas que possui uma força digna do título de 'Ashura'. Agora os dois são obrigados a trabalhar em equipe para cumprir com as misteriosas expectativas do chefe enquanto se fortalecem ao longo das batalhas.",
+      "recomendacao": "Veja o mangá",
       "onde_ver": [
         "Netflix"
       ],
@@ -5538,7 +5534,7 @@
         "paranormal",
         "sci-fi"
       ],
-      "sinopse": "'Para alcançar a paz, os humanos devem compartilhar sua dor' esse é o objetivo do Kizuna Project, que busca desenvolver uma tecnologia capaz conectar as pessoas para acabar com os conflitos. E para completar essa pesquisa, um experimento é iniciado onde 7 individuos juvenis e excentricos são raptad- convidados para compartilharem seus fardos como Kiznavers (e todos choram no cinema). Entre eles se destaca Katsuhira Agata, um jovem de passado nebuloso que perdeu sua capacidade de sentir dor, o que acabou moldando sua personalidade complacente e indiferente. Agora forçado a participar deste experimento, Katsuhira decide aproveitar essa oportunidade para entender melhor as pessoas enquanto tenta recuperar seus sentimentos no processo. ",
+      "sinopse": "'Para alcançar a paz, os humanos devem compartilhar sua dor' esse é o objetivo do Kizuna Project, que busca desenvolver uma tecnologia capaz de conectar as pessoas para acabar com os conflitos. E para completar essa pesquisa, um experimento é iniciado onde 7 indivíduos juvenis e excêntricos são raptad- convidados para compartilharem seus fardos como Kiznaivers (e todos choram no cinema). Entre eles se destaca Katsuhira Agata, um jovem de passado nebuloso que perdeu sua capacidade de sentir dor, o que acabou moldando sua personalidade complacente e indiferente. Agora forçado a participar deste experimento, Katsuhira decide aproveitar essa oportunidade para entender melhor as pessoas enquanto tenta recuperar seus sentimentos no processo.",
       "recomendacao": "Média prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -5548,7 +5544,7 @@
       "estudio": [
         "Trigger"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -5571,7 +5567,7 @@
         "escolar",
         "fofo"
       ],
-      "sinopse": "HitoHito Tadano é um cara mediano e comum, cujo o unico objetivo é desfrutar sua nova vida no ensino médio, ou pelo menos era esse o plano até o destino cruzar seu caminho com Shouko Komi, a super idol e estrela da escola devido a sua aparencia fenomenal e personalidade fria e reservada. Porém, graças à sua alta perspcácia e capacidade de ler o clima, Tadano percebe que toda essa frieza é na verdade ansiedade social, e assim descobre que Komi é na verdade uma garota amével e amigavel mas que sofre de um transtorno sério que a impede de se comunicar com as pessoas ao seu redor. Assim sendo, Tadano se comove e decide usar suas capacidades comunicaivas para ajudar Komi a realizar seu sonho de fazer 100 amigos, que acaba de descer para 99. O que ambos não contavam é que essa escola é basicamente um hospicio.",
+      "sinopse": "HitoHito Tadano é um cara mediano e comum, cujo único objetivo é desfrutar sua nova vida no ensino médio, ou pelo menos era esse o plano até o destino cruzar seu caminho com Shouko Komi, a super idol e estrela da escola devido à sua aparência fenomenal e personalidade fria e reservada. Porém, graças à sua alta perspicácia e capacidade de ler o clima, Tadano percebe que toda essa frieza é na verdade ansiedade social, e assim descobre que Komi é na verdade uma garota amável e amigável mas que sofre de um transtorno sério que a impede de se comunicar com as pessoas ao seu redor. Assim sendo, Tadano se comove e decide usar suas capacidades comunicativas para ajudar Komi a realizar seu sonho de fazer 100 amigos, que acaba de descer para 99. O que ambos não contavam é que essa escola é basicamente um hospício.",
       "recomendacao": "Alta prioridade",
       "onde_ver": [
         "Netflix"
@@ -5600,7 +5596,7 @@
       "dublagem": "dublado",
       "filmes": 3,
       "generos": [],
-      "sinopse": "Após sofrer uma morte patética, Kazuma Satou se encontra no limbo diante de uma bela deusa que lhe oferece a opção de reencarnar normalmente (chato), ou ser transferido para um mundo de fantasia com algum objeto de sua escolha para lutar contra o mau e etc (super legal). Após escolher sabiamente, Kauzuma comprova que um raio não cai duas vezes no mesmo lugar, e decide escolher a própria deusa Aqua como seu 'objeto de apoio'. Porém para seu infortunio, Aqua fora de seu posto não passa de um peso morto, e agora, ambos terão que trabalhar juntos para formar uma equipe esquisita e embracarem em uma jornada para... não morrerem de fome",
+      "sinopse": "Após sofrer uma morte patética, Kazuma Satou se encontra no limbo diante de uma bela deusa que lhe oferece a opção de reencarnar normalmente (chato), ou ser transferido para um mundo de fantasia com algum objeto de sua escolha para lutar contra o mal etc. (super legal). Após escolher sabiamente, Kazuma comprova que um raio não cai duas vezes no mesmo lugar, e decide escolher a própria deusa Aqua como seu 'objeto de apoio'. Porém para seu infortúnio, Aqua fora de seu posto não passa de um peso morto, e agora, ambos terão que trabalhar juntos para formar uma equipe esquisita e embarcarem em uma jornada para... não morrerem de fome.",
       "recomendacao": "Média prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -5613,7 +5609,7 @@
       "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
-      "manual_episodios":"31",
+      "manual_episodios": 31,
       "manual_status": "Incompleto"
     },
     {
@@ -5632,7 +5628,7 @@
         "slice of life",
         "escolar"
       ],
-      "sinopse": "Facilmente confundido com um elemento de cenário, Junta Shiarishi é um estudante que apenas busca desfrutar sua estreia no ensino médio, mas possui uma estranha circunstancia que o torna praticamente invisível para os outros ao seu arredor. Porém existe uma pessoa que faz questão de notar sua presença: Nagisa Kubo, sua colega de classe que se recusa a deixar o pobre garoto apodrecer na solidão. ",
+      "sinopse": "Facilmente confundido com um elemento de cenário, Junta Shiraishi é um estudante que apenas busca desfrutar sua estreia no ensino médio, mas possui uma estranha circunstância que o torna praticamente invisível para os outros ao seu redor. Porém existe uma pessoa que faz questão de notar sua presença: Nagisa Kubo, sua colega de classe que se recusa a deixar o pobre garoto apodrecer na solidão.",
       "recomendacao": "Média prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -5662,12 +5658,12 @@
         "criminal",
         "delinquente",
         "distopia",
-       "sci-fi"
+        "sci-fi"
       ],
-      "sinopse": "O ano é 2052 e uma subta noticia choca o mundo: Deniz Skinner revela que seu remédio Hapna, que supostamente era apenas um analgésico perfeito, era na verdade um veneno extremamente elaborado, e que todos que tomaram a droga iriam começar a morrer em 1 mes caso não consigam pegar a cura que está dcom ele, em outra palavras, ele propoe um pega pega valendo a vida de milhares de pessoas. Em resposta a isso, o governo decide formar um esquadrão descartável responsável por localizar e perseguir Deniz, um esquadrão composto por criminosos e pessoas envolvidas com o crime (basicamente o Esquadrão Suicida). E entre eles se destaca um BRASILEIRO muito pilantra que tem fetiche em escapar de prisões.",
+      "sinopse": "O ano é 2052 e uma súbita notícia choca o mundo: Deniz Skinner revela que seu remédio Hapna, que supostamente era apenas um analgésico perfeito, era na verdade um veneno extremamente elaborado, e que todos que tomaram a droga iriam começar a morrer em 1 mês caso não consigam pegar a cura que está com ele, em outras palavras, ele propõe um pega-pega valendo a vida de milhares de pessoas. Em resposta a isso, o governo decide formar um esquadrão descartável responsável por localizar e perseguir Deniz, um esquadrão composto por criminosos e pessoas envolvidas com o crime (basicamente o Esquadrão Suicida). E entre eles se destaca um BRASILEIRO muito pilantra que tem fetiche em escapar de prisões.",
       "recomendacao": "Alta prioridade",
       "onde_ver": [
-        "Max"
+        "HBO Max"
       ],
       "ordem": null,
       "data_lancamento": "06/04/2025",
@@ -5696,12 +5692,11 @@
         "sobrenatural",
         "criminal",
         "ação",
-        "criminal",
         "drama",
         "mistério",
         "super poderes"
       ],
-      "sinopse": "Indo contra todas as forças do universo, vamos falar do primeiro e unico anime chines bom: Dizem que uma foto vale mais que mil palavras, e logo, elas podem conter inumeros segredos escondidos. Para isso, existe um boato de uma loja de fotografias administrada por uma bruxa que pode descobrir esses segredos perdidos. Mas a verdade é que a loja conta com Cheng Xiaoshi e Lu Guang, dois amigos com poderes misterios que permitem ver o momento em que a foto foi tirada a partir dos olhos do fotógrafo, com Xiaoshi na operação e Lu Guang guiando seu amigo para que ele não cometa erros. Porém viajar ao passado possui riscos graves, e uma pequena alteração pode fud- acabar com a nossa linha do tempo, por isso 2 regras: Voce só tem 12 horas e NADA DE MUDAR O PASSADO... mesmo que ele possa ser doloroso",
+      "sinopse": "Indo contra todas as forças do universo, vamos falar do primeiro e único anime chinês bom: Dizem que uma foto vale mais que mil palavras, e logo, elas podem conter inúmeros segredos escondidos. Para isso, existe um boato de uma loja de fotografias administrada por uma bruxa que pode descobrir esses segredos perdidos. Mas a verdade é que a loja conta com Cheng Xiaoshi e Lu Guang, dois amigos com poderes misteriosos que permitem ver o momento em que a foto foi tirada a partir dos olhos do fotógrafo, com Xiaoshi na operação e Lu Guang guiando seu amigo para que ele não cometa erros. Porém viajar ao passado possui riscos graves, e uma pequena alteração pode fud- acabar com a nossa linha do tempo, por isso 2 regras: Você só tem 12 horas e NADA DE MUDAR O PASSADO... mesmo que ele possa ser doloroso.",
       "recomendacao": "Alta prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -5736,7 +5731,7 @@
         "porrada",
         "romance"
       ],
-      "sinopse": "Já desejou acordar em um corpo diferente? Um corpo atraente, forte e atlético... Uma fantasia bem depreciativa, mas que acaba se tornando a realidade de Park Hyung Suk. Nosso menino Park, que não passava de mais uma vitima de bulliyng, misteriosamente acorda em um corpo completamente diferente logo antes de começar sua vida em uma nova escola, e como ele não é trouxa, ele decide aproveitar ao máximo sua nova vida feliz e popular. Mas como o mundo não é um morango, ainda parece existir uma condição: toda vez que ele dorme, ele acorda em outro corpo, alternando entre seu corpo original e o bonitão no lugar onde ele deixou eles. E como se não bastase, parece existir mais uma condição: atrair confusão.",
+      "sinopse": "Já desejou acordar em um corpo diferente? Um corpo atraente, forte e atlético... Uma fantasia bem depreciativa, mas que acaba se tornando a realidade de Park Hyung Suk. Nosso menino Park, que não passava de mais uma vítima de bullying, misteriosamente acorda em um corpo completamente diferente logo antes de começar sua vida em uma nova escola, e como ele não é trouxa, ele decide aproveitar ao máximo sua nova vida feliz e popular. Mas como o mundo não é um morango, ainda parece existir uma condição: toda vez que ele dorme, ele acorda em outro corpo, alternando entre seu corpo original e o bonitão no lugar onde ele deixou eles. E como se não bastasse, parece existir mais uma condição: atrair confusão.",
       "recomendacao": "Baixa prioridade",
       "onde_ver": [
         "Netflix"
@@ -5750,7 +5745,7 @@
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
-      "manual_status":"Incompleto"
+      "manual_status": "Incompleto"
     },
     {
       "id": 161,
@@ -5766,11 +5761,12 @@
         "comédia",
         "comédia romântica",
         "criminal",
-        "ecchi","fantasia moderna",
+        "ecchi",
+        "fantasia moderna",
         "fofo",
         "romance"
       ],
-      "sinopse": "O que aconteceria se o Ranger vermelho se apaixonase por uma comandante do exército do mau? Bom, ta aí a resposta",
+      "sinopse": "O que aconteceria se o Ranger vermelho se apaixonasse por uma comandante do exército do mal? Bom, tá aí a resposta.",
       "recomendacao": "Média prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -5803,7 +5799,7 @@
         "romance",
         "sobrenatural"
       ],
-      "sinopse": "Imagine a seguinte situação: você tranquilo em casa, até que subtamente uma garota de cosplay aparece na sua porta alegando ser um culpido que possui um caderno mágico chamado Kiss note, e que devido a um pequeno deslize, a vida DELA, e pasme, sua VIDA SEXUAL correm perigo caso VOCê não arrume uma namorada em 24 horas. É essa a enrascada na qual Seiji Aino acaba se metendo, e se você não achar a situação complicada o suficiente, imagina seuu primeiro alvo é uma maluca psicopata, e que as coisas não param por ai.",
+      "sinopse": "Imagine a seguinte situação: você tranquilo em casa, até que subitamente uma garota de cosplay aparece na sua porta alegando ser um cupido que possui um caderno mágico chamado Kiss note, e que devido a um pequeno deslize, a vida DELA, e pasme, sua VIDA SEXUAL correm perigo caso VOCÊ não arrume uma namorada em 24 horas. É essa a enrascada na qual Seiji Aino acaba se metendo, e se você não achar a situação complicada o suficiente, imagine que seu primeiro alvo é uma maluca psicopata, e que as coisas não param por aí.",
       "recomendacao": "Baixa prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -5834,15 +5830,13 @@
         "comédia romântica",
         "comédia",
         "romance",
-         "escolar",
-         "fofo",
-         "slice of life"
+        "escolar",
+        "fofo",
+        "slice of life"
       ],
-      "sinopse": "Todos tivemos aquela fase na escola na qual não nos orgulhamos, para alguns pode ter sido pintar as unhsa de preto, para outros pode ter sido correr com os braços para trás. Porém existem casos graves de desassociação de indentidade, onde as pessoas continuavam a acreditar nas próprias fantasias mesmo no ensino médio, assim sendo apelidadas de Chuunibyou. Com isso em mente, nós conhecemos Yuuta Togashi, um ex Chuunibyou que busca apagar seu passado a todo custo para poder aproveitar uma vida normal de ensino médio, porém, seu passado parece voltar para atormenta-lo em forma de uma garota fofa com Chuunibyou e que insiste em recruta-lo para seu exercito de magos lendários (brincar com ela). Sendo assim agora nosso reabilitado rapaz terá que aturar as esquizitices de sua companheira de alto nível (de problemas mentais)",
+      "sinopse": "Todos tivemos aquela fase na escola da qual não nos orgulhamos, para alguns pode ter sido pintar as unhas de preto, para outros pode ter sido correr com os braços para trás. Porém existem casos graves de dissociação de identidade, onde as pessoas continuavam a acreditar nas próprias fantasias mesmo no ensino médio, assim sendo apelidadas de Chuunibyou. Com isso em mente, nós conhecemos Yuuta Togashi, um ex-Chuunibyou que busca apagar seu passado a todo custo para poder aproveitar uma vida normal de ensino médio, porém, seu passado parece voltar para atormentá-lo em forma de uma garota fofa com Chuunibyou e que insiste em recrutá-lo para seu exército de magos lendários (brincar com ela). Sendo assim agora nosso reabilitado rapaz terá que aturar as esquisitices de sua companheira de alto nível (de problemas mentais)",
       "recomendacao": "Alta prioridade",
-      "onde_ver": [
-
-      ],
+      "onde_ver": [],
       "ordem": null,
       "data_lancamento": "04/10/2012",
       "estudio": [
@@ -5870,11 +5864,9 @@
         "harém",
         "drama"
       ],
-      "sinopse": "Época de eleição para o conselho estudantil e a candidata favorita propõe diversas mudanças, incluindo a abolição de clubes inúteis. Por algum motivo descoonhecido, os membros do clube de Degustação Culinária se sentem ameaçados, e se veem obrigados a concorrer à presidência. O que eles não esperavam é a bagunça que iria se desenrolar, um cheia de amor, eleição e chocolate (cinema).",
+      "sinopse": "Época de eleição para o conselho estudantil e a candidata favorita propõe diversas mudanças, incluindo a abolição de clubes inúteis. Por algum motivo desconhecido, os membros do clube de Degustação Culinária se sentem ameaçados, e se veem obrigados a concorrer à presidência. O que eles não esperavam é a bagunça que iria se desenrolar, uma cheia de amor, eleição e chocolate (cinema).",
       "recomendacao": "Baixa prioridade",
-      "onde_ver": [
-        ""
-      ],
+      "onde_ver": [],
       "ordem": null,
       "data_lancamento": "06/07/2012",
       "estudio": [
@@ -5905,16 +5897,15 @@
         "drama",
         "fantasia",
         "fem-protag",
-         "fofo",
-          "good vibes",
-          "mistério",
-          "sci-fi",
-          "sobrenatural",
-          "tensão",
-          "violência"
-
+        "fofo",
+        "good vibes",
+        "mistério",
+        "sci-fi",
+        "sobrenatural",
+        "tensão",
+        "violência"
       ],
-      "sinopse": "O Abismo, uma cratera colossal e misteriósa que perfura a Terra a profundidades até então desconhecidas pela humanidade. Lar de criaturas, flora, civilizações e tecnologias misteriosas, ela naturalmente atrai diversos exploradores curiosos, esses apelidados de Mergulhadores e ranqueados por cores de apitos com base em sua experiencia. E assim nós temos Riko, uma jovem aventureira que decide finalmente partir para o abismo em busca de sua mãe desaparecida junto seu novo amigo ciborgue com amnesia. O que pode dar de errado? ",
+      "sinopse": "O Abismo, uma cratera colossal e misteriosa que perfura a Terra a profundidades até então desconhecidas pela humanidade. Lar de criaturas, flora, civilizações e tecnologias misteriosas, ela naturalmente atrai diversos exploradores curiosos, esses apelidados de Mergulhadores e ranqueados por cores de apitos com base em sua experiência. E assim nós temos Riko, uma jovem aventureira que decide finalmente partir para o abismo em busca de sua mãe desaparecida junto de seu novo amigo ciborgue com amnésia. O que pode dar de errado?",
       "recomendacao": "Alta prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -5931,36 +5922,37 @@
       "manual_status": null
     },
     {
-    "titulo_referencia": "Magical Senpai",
-    "id_anilist": [
-      105074
-    ],
-    "dublagem": "não dublado",
-    "filmes": 0,
-    "generos": [
-      "comédia romântica",
-      "comédia",
-      "ecchi",
-      "educativo",
-      "romance",
-      "slice of life"
-    ],
-    "sinopse": "Você é um calouro do primeiro ano do ensino médio e precisa de matricular em algum dos clubes escolares contra sua vontade, e assim, você decide ir em busca de um clube que exija o minimo de esforço. Na busca, você acaba achando algo estranho: um clube de magica, onde a lider é uma veterana esquisita que acha que sabe fazer magica, mas que no fim sempre acaba falhando de formas constrangedoras (e surpreendentemente safadas). Mas sei lá né, parece divertio.",
-    "recomendacao": "Baixa prioridade",
-    "onde_ver": [
-      "Crunchyroll"
-    ],
-    "ordem": null,
-    "data_lancamento": "10/07/2019",
-    "estudio": [
-      "LIDENFILMS"
-    ],
-    "classificacao_indicativa": 14,
-    "manual_titulo": null,
-    "manual_capa": null,
-    "manual_episodios": null,
-    "manual_status": null
-  },
+      "id": 166,
+      "titulo_referencia": "Magical Senpai",
+      "id_anilist": [
+        105074
+      ],
+      "dublagem": "não dublado",
+      "filmes": 0,
+      "generos": [
+        "comédia romântica",
+        "comédia",
+        "ecchi",
+        "educativo",
+        "romance",
+        "slice of life"
+      ],
+      "sinopse": "Você é um calouro do primeiro ano do ensino médio e precisa se matricular em algum dos clubes escolares contra sua vontade, e assim, você decide ir em busca de um clube que exija o mínimo de esforço. Na busca, você acaba achando algo estranho: um clube de mágica, onde a líder é uma veterana esquisita que acha que sabe fazer mágica, mas que no fim sempre acaba falhando de formas constrangedoras (e surpreendentemente safadas). Mas sei lá né, parece divertido.",
+      "recomendacao": "Baixa prioridade",
+      "onde_ver": [
+        "Crunchyroll"
+      ],
+      "ordem": null,
+      "data_lancamento": "10/07/2019",
+      "estudio": [
+        "LIDENFILMS"
+      ],
+      "classificacao_indicativa": 14,
+      "manual_titulo": null,
+      "manual_capa": null,
+      "manual_episodios": null,
+      "manual_status": null
+    },
     {
       "id": 167,
       "titulo_referencia": "Makeine: Too Many Losing Heroines!",
@@ -5978,7 +5970,7 @@
         "romance",
         "slice of life"
       ],
-      "sinopse": "Kazuhiko Nukumizu se considera apenas um coadiovante com uma vida de estudante pacata, apenas ponderando como seria viver uma comédia romantica como nos animes (Bom, você não vai adivinhar o que acontece). Após acabar acidentalmente testemunhando um dos maiores foras da humanidade, Nukumizu conhece Anna, a garota que tomou um terrível fora de seu amigo de infancia, e que agora começa a usar o pobre rapaz para desabafar. Após isso a relação dos dois vai se aprofundando enquanto eles se encontram com mais garotas em situações parecidas. Assim formando um estranho clube de perdedoras... e seu amigo com bons conselhos?",
+      "sinopse": "Kazuhiko Nukumizu se considera apenas um coadjuvante com uma vida de estudante pacata, apenas ponderando como seria viver uma comédia romântica como nos animes (Bom, você não vai adivinhar o que acontece). Após acabar acidentalmente testemunhando um dos maiores foras da humanidade, Nukumizu conhece Anna, a garota que tomou um terrível fora de seu amigo de infância, e que agora começa a usar o pobre rapaz para desabafar. Após isso a relação dos dois vai se aprofundando enquanto eles se encontram com mais garotas em situações parecidas. Assim formando um estranho clube de perdedoras... e seu amigo com bons conselhos?",
       "recomendacao": "Alta prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -5987,7 +5979,6 @@
       "data_lancamento": "13/07/2024",
       "estudio": [
         "A-1 Pictures"
-
       ],
       "classificacao_indicativa": 14,
       "manual_titulo": null,
@@ -6012,7 +6003,7 @@
         "fantasia",
         "romance"
       ],
-      "sinopse": "Após finalmente fazer seu caminho até o boss final, nosso herói acabva descobrindo que 'o' Rei demonio, na vedade é uma linda dama que busca a ajuda dele para manter a prosperidade entre as raças. Ela mesma nunca quis eliminar a reaça humana, e mesmo eles teriam muito a perder com o fim da guerra. Sendo assim, o guerreiro decide cooperar com o diabo devido seus argumentos e sua natureza surpreendetemente gentil (mas tb né, com 2 argumento daquele taman-). Mas parece que essa simples cooperação começa a evoluir para algo a mais.",
+      "sinopse": "Após finalmente fazer seu caminho até o boss final, nosso herói acaba descobrindo que 'o' Rei demônio, na verdade é uma linda dama que busca a ajuda dele para manter a prosperidade entre as raças. Ela mesma nunca quis eliminar a raça humana, e mesmo eles teriam muito a perder com o fim da guerra. Sendo assim, o guerreiro decide cooperar com o diabo devido a seus argumentos e sua natureza surpreendentemente gentil (mas tb né, com 2 argumento daquele taman-). Mas parece que essa simples cooperação começa a evoluir para algo a mais.",
       "recomendacao": "Média prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -6048,7 +6039,7 @@
         "romance",
         "super poderes"
       ],
-      "sinopse": "Nas sombras de uma sociedade movida pelo sangue derramado em conflitos, assassinos perpetuam seus legados em familias que passam suas tecnicas originais de geração em geração. E entre as mais prestigiadas está o Clã Gero, reverenciados por suas tecnicas extremamente refinadas de envenenamento, mas que atualmente passam por um problema inusitado: Seu herdeiro não pretende possuir descendentes (ou pelo menos não até ele achar uma mulher que ame). Mas a situação muda quando decidem casar sua irmã (lésbica) com um homem para perpetuar o clã em seu lugar caso ele continue de gracinha. Sem escolha, Hikaru Gero junto de seu novo amig'o' experiente vão em busca de uma pretendente digna e principalmente... tornar ele digno dela     ",
+      "sinopse": "Nas sombras de uma sociedade movida pelo sangue derramado em conflitos, assassinos perpetuam seus legados em famílias que passam suas técnicas originais de geração em geração. E entre as mais prestigiadas está o Clã Gero, reverenciados por suas técnicas extremamente refinadas de envenenamento, mas que atualmente passam por um problema inusitado: Seu herdeiro não pretende possuir descendentes (ou pelo menos não até ele achar uma mulher que ame). Mas a situação muda quando decidem casar sua irmã (lésbica) com um homem para perpetuar o clã em seu lugar caso ele continue de gracinha. Sem escolha, Hikaru Gero junto de seu novo amig'o' experiente vai em busca de uma pretendente digna e principalmente... tornar ele digno dela.",
       "recomendacao": "Média prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -6080,7 +6071,7 @@
         "harém",
         "romance"
       ],
-      "sinopse": "Dizem que o pior que ela pode dizer é 'Não', mas nosso pobre garoto Masamune Makabe descobriu em primeira mão o quão cruel é essa mentira. Após ser apelidado de Poquinho e rejeitado de maneira brutal, Masamune decide dedicar sua vida a se vingar da patricinha, passa por aquelas transformações de pós-termino e fica bonitão a tempo da suas estreia no ensino médio. E por pura COINCIDÊNCIA, na escola, ele acaba se reencontrando com a tal patricinha: Aki Adagaki, que obviamente não reconhece o rapaz completramente mudado. Com os astros alinhados, ele finalmente tem a oportunidade perfeita para concretizar seu plano, ou era isso que ele pensava. Uma misteriosa carta é encontrada em seu armário, cujo o remetente anonimo insinua conhecer seu passado sombrio e parece ser uma ameaça para seu plano incrível. ",
+      "sinopse": "Dizem que o pior que ela pode dizer é 'Não', mas nosso pobre garoto Masamune Makabe descobriu em primeira mão o quão cruel é essa mentira. Após ser apelidado de Porquinho e rejeitado de maneira brutal, Masamune decide dedicar sua vida a se vingar da patricinha, passa por aquelas transformações de pós-término e fica bonitão a tempo da sua estreia no ensino médio. E por pura COINCIDÊNCIA, na escola, ele acaba se reencontrando com a tal patricinha: Aki Adagaki, que obviamente não reconhece o rapaz completamente mudado. Com os astros alinhados, ele finalmente tem a oportunidade perfeita para concretizar seu plano, ou era isso que ele pensava. Uma misteriosa carta é encontrada em seu armário, cujo remetente anônimo insinua conhecer seu passado sombrio e parece ser uma ameaça para seu plano incrível.",
       "recomendacao": "Baixa prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -6117,7 +6108,7 @@
         "porrada",
         "shounen"
       ],
-      "sinopse": "Nesse mundo de fantasia, todas as pessoas nascem com marcas no rosto que identificam sua capacidade magica, decidindo se você é ou não digno de seguir o caminho de se tornar um grande mago. Porém existe uma unica exceção: Mash, um rapaz desprovido de marcas e qualquer tipo de poder magico, uma estranha condição que força o pobre rapaz a se esconder na floresta para não ser capturado como uma aberração. O que ninguém esperava é que o tédio faria com que o garoto dedicasse todo seu tempo malhando e se fortalecendo... algo que claramente acaba passando do ponto. Porém sua paz é interrompida por uma série de eventos que acabam forçando o jovem a frequentar uma escola de magia com a condição de se tornar um estudante de honra, onde o Saitama.Jr passa a usar sua força sobre-humana para disfarçar sua falta de magia. É o ditado: só usa magia quem não se garante no soco. ",
+      "sinopse": "Nesse mundo de fantasia, todas as pessoas nascem com marcas no rosto que identificam sua capacidade mágica, decidindo se você é ou não digno de seguir o caminho de se tornar um grande mago. Porém existe uma única exceção: Mash, um rapaz desprovido de marcas e qualquer tipo de poder mágico, uma estranha condição que força o pobre rapaz a se esconder na floresta para não ser capturado como uma aberração. O que ninguém esperava é que o tédio faria com que o garoto dedicasse todo seu tempo malhando e se fortalecendo... algo que claramente acaba passando do ponto. Porém sua paz é interrompida por uma série de eventos que acabam forçando o jovem a frequentar uma escola de magia com a condição de se tornar um estudante de honra, onde o Saitama Jr. passa a usar sua força sobre-humana para disfarçar sua falta de magia. É o ditado: só usa magia quem não se garante no soco.",
       "recomendacao": "Alta prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -6534,7 +6525,7 @@
         "ecchi",
         "slice of life"
       ],
-      "sinopse": "Haruaka sempre teve uma queda pela perfeita e famosa representante de classe, Akiho, e finalmente decide confessar seus sentimentos. O que ele não esperava era que ela aceitasse com tamanha facilidade, nem que fosse tão... estranha? Akiho é surpreendentemente pervertida e só faz piadas e comentários de teor sexual. “Ó céus, no que eu me meti?”",
+      "sinopse": "Haruka sempre teve uma queda pela perfeita e famosa representante de classe, Akiho, e finalmente decide confessar seus sentimentos. O que ele não esperava era que ela aceitasse com tamanha facilidade, nem que fosse tão... estranha? Akiho é surpreendentemente pervertida e só faz piadas e comentários de teor sexual. “Ó céus, no que eu me meti?”",
       "recomendacao": "Baixa prioridade",
       "onde_ver": [
         "Crunchyroll"
@@ -6544,7 +6535,7 @@
       "estudio": [
         "Diomedéa"
       ],
-      "classificacao_indicativa": "16",
+      "classificacao_indicativa": 16,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -6573,7 +6564,7 @@
       "estudio": [
         "Bones"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -6926,7 +6917,8 @@
       "ordem": null,
       "data_lancamento": "05/10/2015",
       "estudio": [
-        "Madhouse, J.C.Staff"
+        "Madhouse",
+        "J.C.Staff"
       ],
       "classificacao_indicativa": null,
       "manual_titulo": null,
@@ -7360,7 +7352,7 @@
       "ordem": null,
       "data_lancamento": "15/10/2021",
       "estudio": [
-        "Wit Studio"
+        "WIT Studio"
       ],
       "classificacao_indicativa": null,
       "manual_titulo": null,
@@ -7385,7 +7377,8 @@
       "ordem": null,
       "data_lancamento": "05/10/2024",
       "estudio": [
-        "Ranma ½ (2024): MAPPA; Ranma ½ (1989): Deen"
+        "MAPPA",
+        "Studio Deen"
       ],
       "classificacao_indicativa": null,
       "manual_titulo": null,
@@ -7470,7 +7463,7 @@
       "estudio": [
         "Brain's Base"
       ],
-      "classificacao_indicativa": "16",
+      "classificacao_indicativa": 16,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -8019,7 +8012,8 @@
       "ordem": null,
       "data_lancamento": "09/04/2022",
       "estudio": [
-        "WIT Studio, CloverWorks"
+        "WIT Studio",
+        "CloverWorks"
       ],
       "classificacao_indicativa": null,
       "manual_titulo": null,
@@ -8064,7 +8058,9 @@
       "sinopse": null,
       "recomendacao": null,
       "onde_ver": [
-        "Hulu/Disney+/Max"
+        "Hulu",
+        "Disney+",
+        "HBO Max"
       ],
       "ordem": null,
       "data_lancamento": "27/06/2024",
@@ -8243,7 +8239,7 @@
       "ordem": null,
       "data_lancamento": "02/10/2018",
       "estudio": [
-        "Eight Bit"
+        "8bit"
       ],
       "classificacao_indicativa": null,
       "manual_titulo": null,
@@ -8381,7 +8377,7 @@
       "estudio": [
         "Studio Comet"
       ],
-      "classificacao_indicativa": "16",
+      "classificacao_indicativa": 16,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -8680,7 +8676,7 @@
       "ordem": null,
       "data_lancamento": "05/10/2014",
       "estudio": [
-        "Eight Bit"
+        "8bit"
       ],
       "classificacao_indicativa": null,
       "manual_titulo": null,
@@ -8706,7 +8702,7 @@
       "ordem": null,
       "data_lancamento": "09/10/2011",
       "estudio": [
-        "Asread"
+        "asread."
       ],
       "classificacao_indicativa": null,
       "manual_titulo": null,
@@ -8856,7 +8852,7 @@
       "ordem": null,
       "data_lancamento": "11/04/2024",
       "estudio": [
-        "Hornets"
+        "HORNETS"
       ],
       "classificacao_indicativa": null,
       "manual_titulo": null,
@@ -9084,7 +9080,8 @@
       "ordem": null,
       "data_lancamento": "05/10/2014",
       "estudio": [
-        "A-1 Pictures, Deen"
+        "A-1 Pictures",
+        "Studio Deen"
       ],
       "classificacao_indicativa": null,
       "manual_titulo": null,
@@ -9419,7 +9416,7 @@
       "ordem": null,
       "data_lancamento": "11/04/2021",
       "estudio": [
-        "Liden Films"
+        "LIDENFILMS"
       ],
       "classificacao_indicativa": null,
       "manual_titulo": null,
@@ -9745,7 +9742,7 @@
       "ordem": null,
       "data_lancamento": "10/07/2020",
       "estudio": [
-        "Engi"
+        "ENGI"
       ],
       "classificacao_indicativa": null,
       "manual_titulo": null,
@@ -9765,7 +9762,7 @@
       "sinopse": null,
       "recomendacao": null,
       "onde_ver": [
-        "Max"
+        "HBO Max"
       ],
       "ordem": null,
       "data_lancamento": "29/09/2024",
@@ -9804,7 +9801,7 @@
       "estudio": [
         "Nippon Animation"
       ],
-      "classificacao_indicativa": "10",
+      "classificacao_indicativa": 10,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -9828,7 +9825,7 @@
       "ordem": null,
       "data_lancamento": "08/07/2019",
       "estudio": [
-        "Wit Studio"
+        "WIT Studio"
       ],
       "classificacao_indicativa": null,
       "manual_titulo": null,
@@ -9883,9 +9880,10 @@
       "ordem": null,
       "data_lancamento": "07/04/2019",
       "estudio": [
-        "Arvo Animation, Silver"
+        "Arvo Animation",
+        "Studio Silver"
       ],
-      "classificacao_indicativa": "14",
+      "classificacao_indicativa": 14,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
@@ -10058,7 +10056,7 @@
       "ordem": null,
       "data_lancamento": "10/07/2024",
       "estudio": [
-        "Ezoʼla"
+        "Ezo'la"
       ],
       "classificacao_indicativa": null,
       "manual_titulo": null,
@@ -10133,7 +10131,7 @@
       "ordem": null,
       "data_lancamento": "05/04/2022",
       "estudio": [
-        "Lidenfilms"
+        "LIDENFILMS"
       ],
       "classificacao_indicativa": null,
       "manual_titulo": null,
@@ -10183,7 +10181,7 @@
       "ordem": null,
       "data_lancamento": "12/04/2015",
       "estudio": [
-        "Liden Films"
+        "LIDENFILMS"
       ],
       "classificacao_indicativa": null,
       "manual_titulo": null,
@@ -10217,7 +10215,6 @@
       "manual_titulo": "Yao Jing Zhong Zhi Shou Ce",
       "manual_capa": "imagens_manuais/Yao Jing Zhong Zhi Shou Ce.jpg",
       "manual_episodios": 14,
-      "manual_ano": null,
       "manual_status": "Finalizado"
     },
     {
