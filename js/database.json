@@ -6100,13 +6100,25 @@
       "id": 171,
       "titulo_referencia": "MASHLE: MAGIC AND MUSCLES",
       "id_anilist": [
-        151801
+        151801,
+        166610,
+        177704
       ],
       "dublagem": "dublado",
       "filmes": 0,
-      "generos": [],
-      "sinopse": null,
-      "recomendacao": null,
+      "generos": [
+        "fantasia",
+        "aventura",
+        "ação",
+        "comédia",
+        "escolar",
+        "family friendly",
+        "magia",
+        "porrada",
+        "shounen"
+      ],
+      "sinopse": "Nesse mundo de fantasia, todas as pessoas nascem com marcas no rosto que identificam sua capacidade magica, decidindo se você é ou não digno de seguir o caminho de se tornar um grande mago. Porém existe uma unica exceção: Mash, um rapaz desprovido de marcas e qualquer tipo de poder magico, uma estranha condição que força o pobre rapaz a se esconder na floresta para não ser capturado como uma aberração. O que ninguém esperava é que o tédio faria com que o garoto dedicasse todo seu tempo malhando e se fortalecendo... algo que claramente acaba passando do ponto. Porém sua paz é interrompida por uma série de eventos que acabam forçando o jovem a frequentar uma escola de magia com a condição de se tornar um estudante de honra, onde o Saitama.Jr passa a usar sua força sobre-humana para disfarçar sua falta de magia. É o ditado: só usa magia quem não se garante no soco. ",
+      "recomendacao": "Alta prioridade",
       "onde_ver": [
         "Crunchyroll"
       ],
@@ -6115,7 +6127,7 @@
       "estudio": [
         "A-1 Pictures"
       ],
-      "classificacao_indicativa": null,
+      "classificacao_indicativa": 12,
       "manual_titulo": null,
       "manual_capa": null,
       "manual_episodios": null,
