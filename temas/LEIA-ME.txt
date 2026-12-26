@@ -1,0 +1,22 @@
+Imagens dos temas. Os temas em si ficam em js/temas.json.
+
+Como criar um tema novo:
+1. Em js/temas.json, copie um bloco da lista "temas" e mude "id" (minúsculo, sem espaço
+   nem acento, e nunca mais mude depois) e "nome".
+2. "tipo": "claro" ou "escuro" (faz os selects e barras de rolagem combinarem).
+3. "herda": "escuro" (opcional) = começa igual a outro tema e você só escreve o que muda.
+4. "cores": bg (fundo), surface (cartões/painéis), accent (destaque), text (texto),
+   on-accent (texto em cima do destaque). Qualquer cor CSS vale (#rrggbb, rgb(), etc).
+   Cor inválida é ignorada. Tema com erro não derruba os outros.
+5. Teste sem salvar abrindo o site com ?tema=ID no fim do endereço (ex.: catalogo.html?tema=oceano).
+
+Imagens (opcional), dentro de "imagens". Guarde os arquivos em temas/ID/ (sem espaço nem acento):
+  "fundo":   { "arquivo": "temas/ID/fundo.webp", "pelicula": 0.5 }
+              wallpaper fixo; "pelicula" (0 a 1) escurece (ou clareia, em tema claro) a imagem
+              pra o texto continuar legível.
+  "titulo":  { "arquivo": "temas/ID/titulo.png", "altura-home": 120, "altura-catalogo": 36 }
+              troca o texto "Tô Entediado" por uma imagem (alturas em pixels).
+  "moldura": { "arquivo": "temas/ID/moldura.png", "corte": 60, "largura": 28, "repeticao": "stretch" }
+              moldura da página inicial. PNG com o centro transparente; "corte" é quanto das
+              bordas da imagem vira canto, "largura" é a espessura na tela.
+Dica: wallpaper em .webp ou .jpg, uns 1600px de largura e até ~300 KB.

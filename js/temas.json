@@ -1,0 +1,40 @@
+{
+  "padrao": "natal",
+  "temas": [
+    {
+      "id": "escuro",
+      "nome": "Escuro",
+      "icone": "🌙",
+      "tipo": "escuro",
+      "cores": { "bg": "#000000", "surface": "#233D4D", "accent": "#FE7F2D", "text": "#EAECF0", "on-accent": "#0a0a0a" }
+    },
+    {
+      "id": "claro",
+      "nome": "Claro",
+      "icone": "☀️",
+      "tipo": "claro",
+      "cores": { "bg": "#EAEFEF", "surface": "#BFC9D1", "accent": "#FF9B51", "text": "#25343F", "on-accent": "#0a0a0a" }
+    },
+    {
+      "id": "oceano",
+      "nome": "Oceano",
+      "icone": "🌊",
+      "herda": "escuro",
+      "cores": { "bg": "#06141f", "surface": "#0f3a4f", "accent": "#3ec6e0" }
+    },
+    {
+      "id": "natal",
+      "nome": "Natal",
+      "icone": "🎄",
+      "herda": "escuro",
+      "cores": { "bg": "#771617", "surface": "#004900", "accent": "#2ECC71" },
+      "imagens": {
+          "fundo": {
+            "arquivo": "temas/natal/fundo.jpg",
+            "pelicula": 0.35
+          },
+          "titulo":  { "arquivo": "temas/natal/titulo.png", "altura-home": 120, "altura-catalogo": 36 }
+      }
+    }
+  ]
+}
