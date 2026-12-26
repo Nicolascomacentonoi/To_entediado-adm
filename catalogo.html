@@ -7,21 +7,23 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="stylesheet" href="css/style.css">
-<script>
-  if (localStorage.getItem('to_entediado_theme') === 'light') {
-    document.documentElement.classList.add('light');
-  }
-</script>
+<script src="js/theme-boot.js"></script>
 </head>
 <body class="page-fade bg-[var(--color-bg)] text-[var(--color-text)] min-h-screen">
 
   <header class="sticky top-0 z-30 backdrop-blur border-b px-4 sm:px-8 py-4" style="background: color-mix(in srgb, var(--color-bg) 90%, transparent); border-color: color-mix(in srgb, var(--color-text) 15%, transparent);">
     <div class="max-w-7xl mx-auto flex flex-col gap-4">
       <div class="flex items-center justify-between gap-3">
-        <a href="index.html" id="logoLink" data-fade-link class="font-display text-3xl tracking-wide">Tô Entediado</a>
+        <a href="index.html" id="logoLink" data-fade-link class="font-display text-3xl tracking-wide"><span
+          class="site-title"
+          data-local="catalogo"
+          data-texto-original="Tô Entediado"
+        >
+          Tô Entediado
+        </span></a>
         <div class="flex items-center gap-3">
           <span id="resultCount" class="text-xs opacity-60"></span>
-          <button id="themeToggle" class="theme-toggle" type="button">☀️</button>
+          <button id="themeToggle" class="theme-toggle" type="button" title="Escolher tema">🎨</button>
           <button id="infoToggle" class="theme-toggle" type="button" title="Sobre essa página">ⓘ</button>
         </div>
       </div>
@@ -111,7 +113,7 @@
           </div>
         </div>
       </div>
-      <button id="ordemBtn" type="button" class="hidden absolute bottom-3 right-3 rounded-lg px-3 py-2 text-xs font-semibold" style="background: var(--color-accent); color: #0a0a0a;">
+      <button id="ordemBtn" type="button" class="hidden absolute bottom-3 right-3 rounded-lg px-3 py-2 text-xs font-semibold" style="background: var(--color-accent); color: var(--color-on-accent);">
         📺 Ordem
       </button>
     </div>
@@ -142,7 +144,7 @@
   // Texto explicativo dessa página, mostrado no botão de info (ⓘ). Preencha à vontade.
   const INFO_TEXT = `Na página de catálogo, você poderá ver todos os animes já avaliados, com informações como: quantidade de episódios e filmes, se possui dublagem em português, qual estúdio o produziu, classificação indicativa (não oficial) e data de lançamento. Além disso, há uma classificação pessoal de prioridade, filtros estabelecidos por mim e, por fim, uma sinopse divertida e realista, escrita por um telespectador imparcial com o objetivo de te entreter um pouco enquanto você explora o site.
 
-Na parte superior da página, você encontra algumas ferramentas: um botão para alternar entre tema escuro e claro; uma barra de pesquisa, onde é possível buscar um anime específico ou um estúdio de sua preferência; um botão de organização, que permite alterar a ordem de exibição do catálogo, acompanhado de um botão para inverter essa ordem; e, por fim, um botão de filtro, que permite refinar os animes por prioridade, dublagem, classificação indicativa, onde assistir e, principalmente, por gênero (caso não entenda algum filtro específico, basta passar o mouse sobre ele por alguns instantes para ver uma breve explicação).`;
+Na parte superior da página, você encontra algumas ferramentas: um botão para escolher o tema do site; uma barra de pesquisa, onde é possível buscar um anime específico ou um estúdio de sua preferência; um botão de organização, que permite alterar a ordem de exibição do catálogo, acompanhado de um botão para inverter essa ordem; e, por fim, um botão de filtro, que permite refinar os animes por prioridade, dublagem, classificação indicativa, onde assistir e, principalmente, por gênero (caso não entenda algum filtro específico, basta passar o mouse sobre ele por alguns instantes para ver uma breve explicação).`;
 </script>
 <script src="js/theme.js"></script>
 <script src="js/merge.js"></script>

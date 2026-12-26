@@ -7,23 +7,24 @@
 <link rel="icon" type="image/png" href="favicon.png">
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="stylesheet" href="css/style.css">
-<script>
-  // aplica o tema salvo antes de renderizar, pra não piscar
-  if (localStorage.getItem('to_entediado_theme') === 'light') {
-    document.documentElement.classList.add('light');
-  }
-</script>
+<script src="js/theme-boot.js"></script>
 </head>
 <body class="page-fade bg-[var(--color-bg)] text-[var(--color-text)] min-h-screen relative">
 
   <div class="page-frame">
     <div class="absolute top-4 right-4 flex gap-2">
-      <button id="themeToggle" class="theme-toggle" type="button">☀️</button>
+      <button id="themeToggle" class="theme-toggle" type="button" title="Escolher tema">🎨</button>
       <button id="infoToggle" class="theme-toggle" type="button" title="Sobre essa página">ⓘ</button>
     </div>
 
     <div class="text-center max-w-xl w-full px-6">
-      <h1 class="font-display text-7xl sm:text-8xl tracking-wide mb-2">Tô Entediado</h1>
+      <h1 class="font-display text-7xl sm:text-8xl tracking-wide mb-2"><span
+  class="site-title"
+  data-local="home"
+  data-texto-original="Tô Entediado"
+>
+  Tô Entediado
+</span></h1>
 
 
       <form id="searchForm" class="flex gap-2 mb-8">
@@ -40,7 +41,7 @@
         </button>
       </form>
 
-      <a href="catalogo.html" id="catalogoBtn" class="inline-block font-semibold rounded-lg px-8 py-3 transition-colors" style="background: var(--color-accent); color: #0a0a0a;">
+      <a href="catalogo.html" id="catalogoBtn" class="inline-block font-semibold rounded-lg px-8 py-3 transition-colors" style="background: var(--color-accent); color: var(--color-on-accent);">
         Ir para o catálogo
       </a>
     </div>

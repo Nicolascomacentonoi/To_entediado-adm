@@ -4,20 +4,65 @@
   font-family: 'Bebas Neue', sans-serif;
 }
 
-:root,
-html:not(.light) {
+/* tema padrão (reserva): vale quando js/temas.json não carrega.
+   Os temas de verdade ficam em js/temas.json e sobrescrevem essas variáveis. */
+:root {
+  color-scheme: dark;
   --color-bg: #000000;
   --color-surface: #233D4D;
   --color-accent: #FE7F2D;
   --color-text: #EAECF0;
+  --color-on-accent: #0a0a0a;
 }
 
-html.light {
-  --color-bg: #EAEFEF;
-  --color-surface: #BFC9D1;
-  --color-accent: #FF9B51;
-  --color-text: #25343F;
+/* wallpaper do tema (camada fixa atrás do conteúdo) */
+#temaFundo {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-size: cover;
+  background-position: center;
+  pointer-events: none;
 }
+.site-title {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.site-title img {
+  display: block;
+  height: 1em;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* painel de escolha de tema */
+.tema-card {
+  text-align: left;
+  background: var(--color-bg);
+  color: var(--color-text);
+  border: 2px solid color-mix(in srgb, var(--color-text) 25%, transparent);
+  border-radius: 12px;
+  padding: 8px;
+  cursor: pointer;
+}
+.tema-card[aria-current="true"] { border-color: var(--color-accent); }
+.tema-previa {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 56px;
+  border-radius: 8px;
+  padding: 0 10px;
+  margin-bottom: 6px;
+  font-weight: 700;
+  background-size: cover;
+  background-position: center;
+}
+.tema-previa i { width: 18px; height: 18px; border-radius: 999px; border: 1px solid rgba(128,128,128,.5); }
+.tema-nome { font-size: 13px; font-weight: 600; }
 
 body {
   background: var(--color-bg);
@@ -122,7 +167,7 @@ input::placeholder {
   z-index: 100;
   max-width: 260px;
   background: var(--color-accent);
-  color: #0a0a0a;
+  color: var(--color-on-accent);
   font-size: 12px;
   font-weight: 600;
   line-height: 1.4;
@@ -185,7 +230,7 @@ input::placeholder {
 }
 .ordem-item .ordem-numero {
   background: var(--color-accent);
-  color: #0a0a0a;
+  color: var(--color-on-accent);
   font-weight: 700;
   font-size: 12px;
   width: 22px;
